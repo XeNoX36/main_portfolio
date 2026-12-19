@@ -1,1 +1,1 @@
-Updated portfolio: replaces Retail Business Analysis with SQL with the Quantium Retail Analytics Internship project. Includes extracted notebook visualizations and rendered code excerpts. Open the HTML file with the accompanying img folder preserved.
+# Welcome to my Portfolio Website
