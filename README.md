@@ -4,7 +4,7 @@ A modern, interactive portfolio showcasing **20 data projects** across analytics
 
 Built as a single static page with vanilla HTML, CSS and JavaScript. There is no framework and no build step.
 
-> **Live site:** _add your link here_
+> **Live site:** https://xenox36.github.io/main_portfolio/
 
 ---
 
@@ -94,7 +94,7 @@ All content is data inside `index.html`, so most edits need no layout changes.
 
 ### Before going live
 
-- **Link previews:** in the `<head>`, replace `SITE_URL` (5 places) with your live address so WhatsApp, LinkedIn and X show the preview image. Make sure `img/og-preview.png` exists.
+- **Link previews:** the `<head>` already points to `https://xenox36.github.io/main_portfolio`. If the site moves, update the canonical, `og:url` and image URLs, and keep `img/og-preview.png` in place.
 - **Resume button:** add your PDF to `resume/` and keep the filename in sync with the button's `href`.
 - **Analytics (optional):** set `var ANALYTICS = { provider: "plausible", id: "yourdomain.com" }` or `{ provider: "goatcounter", id: "yourcode" }`. It is off by default, respects Do Not Track and does not run on localhost.
 
