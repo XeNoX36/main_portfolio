@@ -1,4 +1,30 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0B1530">
+<meta name="author" content="Samuel Adelaja">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2314b8a6'/%3E%3Cstop offset='1' stop-color='%236366f1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='34' font-weight='800' text-anchor='middle' fill='white'%3ES%3C/text%3E%3C/svg%3E">
+<!-- Social sharing preview (live address: https://xenox36.github.io/main_portfolio). Update these URLs if the site moves. -->
+<link rel="canonical" href="https://xenox36.github.io/main_portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Samuel Adelaja">
+<meta property="og:title" content="Samuel Adelaja | Data Analyst, BI & Machine Learning Portfolio">
+<meta property="og:description" content="20 projects across analytics, BI, data science and machine learning, from Power BI dashboards to leakage-safe predictive models. Open to opportunities.">
+<meta property="og:url" content="https://xenox36.github.io/main_portfolio/">
+<meta property="og:image" content="https://xenox36.github.io/main_portfolio/img/og-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Samuel Adelaja, Data Analytics, BI and Machine Learning portfolio">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Samuel Adelaja | Data Analyst, BI & Machine Learning Portfolio">
+<meta name="twitter:description" content="20 projects across analytics, BI, data science and machine learning. Open to opportunities.">
+<meta name="twitter:image" content="https://xenox36.github.io/main_portfolio/img/og-preview.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Samuel Adelaja","jobTitle":"Data Analyst","description":"Data analyst and machine learning practitioner with a B.Sc. in Human Anatomy, building dashboards and predictive models.","email":"mailto:adelajasamuel99@gmail.com","telephone":"+2348085526159","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"sameAs":["https://linkedin.com/in/adelajasamuel99","https://github.com/XeNoX36"],"knowsAbout":["Data Analytics","Business Intelligence","SQL","Power BI","Python","Machine Learning"]}
+</script>
 <title>Samuel Adelaja | Data Analytics, BI & Machine Learning Portfolio</title>
 <meta name="description" content="Portfolio of Samuel Adelaja: data analytics, business intelligence, research and machine learning projects using SQL, Excel, Python, Power BI and Tableau.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -163,16 +189,16 @@ section { padding-block: 4.5rem 1rem; }
 @keyframes slide { to { transform: translateX(-50%); } }
 
 /* filters + cards */
-.filters { display: flex; gap: .4rem; flex-wrap: wrap; }
+.filters { display: flex; gap: .4rem; flex-wrap: wrap; margin-top: .9rem; }
 .chip { border: 1px solid var(--glass-line); background: var(--glass); border-radius: 999px; padding: .4rem .95rem; cursor: pointer; font-weight: 600; font-size: .86rem; backdrop-filter: blur(10px); }
 .chip:hover { background: var(--glass-hi); }
 .chip[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
-.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem; align-items: stretch; }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem; align-items: stretch; margin-top: 1.25rem; }
 .project-pagination { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-top: 1.4rem; }
 .project-pagination button { border: 1px solid var(--glass-line); background: var(--glass); border-radius: 999px; padding: .55rem 1rem; cursor: pointer; font: 600 .86rem var(--font-body); }
 .project-pagination button:disabled { opacity: .4; cursor: not-allowed; }
 .project-pagination span { color: var(--muted); font: 500 .78rem var(--font-mono); }
-.card { text-align: left; padding: 0; cursor: pointer; display: flex; flex-direction: column; color: inherit; transition: transform .2s ease-out, border-color .2s; transform-style: preserve-3d; }
+.card { position: relative; text-align: left; padding: 0; cursor: pointer; display: flex; flex-direction: column; color: inherit; transition: transform .2s ease-out, border-color .2s; transform-style: preserve-3d; }
 .card:hover { border-color: var(--c1); }
 .card[hidden] { display: none; }
 .card.slot { border-style: dashed; }
@@ -201,6 +227,8 @@ dialog::backdrop { background: rgba(4, 8, 22, .6); backdrop-filter: blur(8px); }
 .dlg .x { position: sticky; top: 0; float: right; border: 1px solid var(--glass-line); background: var(--glass-hi); border-radius: 50%; width: 2.5rem; height: 2.5rem; cursor: pointer; font-size: 1.2rem; margin: 0 0 .5rem .5rem; }
 .dlg h3 { font-size: clamp(1.9rem, 4.5vw, 2.9rem); font-weight: 800; margin: .6rem 0 1rem; }
 .dlg .lead { color: var(--muted); font-size: 1.08rem; max-width: 44rem; }
+.dlg .plinks { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.35rem 0 .25rem; }
+.dlg .plinks .btn { padding: .7rem 1.25rem; font-size: .95rem; }
 .dlg ul { padding-left: 1.2rem; margin: 1.25rem 0; display: grid; gap: .5rem; }
 .dlg li::marker { color: var(--c1); }
 .shots { display: grid; gap: 1rem; margin-top: 1.5rem; }
@@ -232,20 +260,39 @@ dialog::backdrop { background: rgba(4, 8, 22, .6); backdrop-filter: blur(8px); }
 /* experience */
 .jobs { display: grid; gap: 1rem; position: relative; padding-left: 1.6rem; }
 .jobs::before { content: ""; position: absolute; left: .45rem; top: .6rem; bottom: .6rem; width: 2px; background: linear-gradient(var(--c1), var(--c2), var(--c3)); border-radius: 2px; opacity: .7; }
-.job { padding: 1.3rem 1.5rem; position: relative; }
+.job { padding: 1.3rem 1.5rem; position: relative; text-align: left; cursor: pointer; transition: transform .15s, border-color .2s, box-shadow .2s; width: 100%; }
+.job:hover { border-color: var(--c1); transform: translateY(-2px); }
 .job::before { content: ""; position: absolute; left: -1.62rem; top: 1.55rem; width: .9rem; height: .9rem; border-radius: 50%; background: var(--bg); border: 3px solid var(--c1); box-shadow: 0 0 14px var(--c1); z-index: 3; }
 .job .when { color: var(--brand-ink); }
+.job-top { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
 .job h3 { font-size: 1.3rem; font-weight: 700; margin: .3rem 0; }
 .job p { color: var(--muted); max-width: 44rem; }
 .job.featured { background: linear-gradient(135deg, color-mix(in srgb, var(--c1) 22%, var(--glass)), color-mix(in srgb, var(--c2) 18%, var(--glass))); }
+.job .cred-hint { display: inline-flex; align-items: center; gap: .35rem; font-family: var(--font-mono); font-size: .68rem; letter-spacing: .05em; text-transform: uppercase; color: var(--brand-ink); margin-top: .6rem; font-weight: 600; }
+.job .cred-hint svg { width: 13px; height: 13px; }
+
+/* credential modal extras */
+.cred-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-top: 1.25rem; }
+.cred-item { border: 1px solid var(--glass-line); background: var(--glass-hi); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
+.cred-item .thumb { background: var(--code-bg); height: 190px; display: grid; place-items: center; overflow: hidden; cursor: pointer; position: relative; }
+.cred-item .thumb img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform .4s; }
+.cred-item .thumb:hover img { transform: scale(1.04); }
+.cred-item .meta { padding: .85rem 1rem; display: flex; flex-direction: column; gap: .2rem; }
+.cred-item .meta b { font-family: var(--font-display); font-size: .95rem; }
+.cred-item .meta span { font-size: .78rem; color: var(--muted); }
+.cred-item .acts { display: flex; gap: .4rem; padding: 0 1rem 1rem; margin-top: auto; }
+.cred-item .acts a, .cred-item .acts button { flex: 1; text-align: center; justify-content: center; padding: .5rem .6rem; font-size: .78rem; border-radius: 999px; text-decoration: none; font-weight: 700; border: 1px solid var(--glass-line); background: var(--glass); color: var(--text); cursor: pointer; display: inline-flex; align-items: center; gap: .3rem; }
+.cred-item .acts a.primary { border: 0; background: linear-gradient(135deg, var(--btn-a), var(--btn-b)); color: var(--on-btn); }
+.cred-item .acts a:hover, .cred-item .acts button:hover { transform: translateY(-1px); }
+.cred-actions-bar { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.25rem; }
 
 /* skills */
-.cols { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
-.col { padding: 1.2rem 1.2rem 1.35rem; transition: transform .25s, box-shadow .25s, border-color .25s; }
+.cols { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; align-items: start; }
+.col { padding: .8rem .85rem .9rem; transition: transform .25s, box-shadow .25s, border-color .25s; }
 .col.on { border-color: var(--c1); box-shadow: inset 0 1px 0 var(--spec), 0 24px 60px -24px var(--c1); transform: translateY(-4px); }
-.col h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: .8rem; }
-.col ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .45rem; }
-.sk { border: 1px solid var(--glass-line); background: var(--glass-hi); border-radius: 999px; padding: .4rem .9rem; cursor: pointer; font-weight: 600; font-size: .88rem; }
+.col h3 { font-size: .95rem; font-weight: 700; margin-bottom: .55rem; }
+.col ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .3rem; }
+.sk { border: 1px solid var(--glass-line); background: var(--glass-hi); border-radius: 999px; padding: .2rem .6rem; cursor: pointer; font-weight: 600; font-size: .72rem; line-height: 1.35; }
 .sk:hover { border-color: var(--c1); }
 .sk.slot { border-style: dashed; background: transparent; color: var(--muted); cursor: default; font-weight: 500; }
 .term { margin-top: 1rem; background: var(--code-bg); color: var(--code-fg); border-radius: 22px; border: 1px solid rgba(255,255,255,.14); overflow: hidden; display: flex; flex-direction: column; min-height: 17rem; box-shadow: 0 30px 60px -30px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.14); }
@@ -258,7 +305,19 @@ dialog::backdrop { background: rgba(4, 8, 22, .6); backdrop-filter: blur(8px); }
 .term form label { color: #2DE2C3; }
 .term input { flex: 1; min-width: 0; background: transparent; border: 0; color: var(--code-fg); font: inherit; outline: none; }
 
+.dlg .case { margin: 1.1rem 0 1.4rem; padding: 1.1rem; border-radius: 18px; background: var(--glass-hi); border: 1px solid var(--glass-line); }
+.dlg .case-tag { display: block; font-size: .72rem; text-transform: uppercase; letter-spacing: .12em; color: var(--brand-ink); margin-bottom: .75rem; font-weight: 700; }
+.dlg .case-hook { margin: 0 0 .9rem; font-family: var(--font-display); font-size: clamp(1.15rem, 2.6vw, 1.5rem); font-weight: 800; line-height: 1.25; letter-spacing: -.01em; }
+.dlg .case-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+.dlg .case-cell { padding: .85rem .95rem; border-radius: 14px; background: var(--glass); border: 1px solid var(--glass-line); }
+.dlg .case-cell span { font-size: .68rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); font-weight: 700; }
+.dlg .case-cell p { margin: .35rem 0 0; font-size: .9rem; line-height: 1.5; }
+.card .cs-pill { position: absolute; top: .8rem; right: .8rem; z-index: 2; font-size: .62rem; text-transform: uppercase; letter-spacing: .1em; font-weight: 700; padding: .25rem .6rem; border-radius: 999px; background: linear-gradient(135deg, var(--btn-a), var(--btn-b)); color: var(--on-btn); }
+@media (max-width: 640px) { .dlg .case-grid { grid-template-columns: 1fr; } }
 /* contact */
+.btn.cv { display: inline-flex; align-items: center; gap: .45rem; }
+.cta-block .btn.wa { background: #25D366; border-color: #25D366; color: #06331a; display: inline-flex; align-items: center; gap: .45rem; }
+.cta-block .btn.wa:hover { filter: brightness(1.06); }
 .cta-block { padding: clamp(1.75rem, 5vw, 3.5rem); display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 2rem; align-items: end; background: linear-gradient(135deg, color-mix(in srgb, var(--c1) 30%, var(--glass)), color-mix(in srgb, var(--c2) 26%, var(--glass)) 60%, color-mix(in srgb, var(--c3) 24%, var(--glass))); }
 .cta-block h2 { font-size: clamp(2.2rem, 5.6vw, 4rem); font-weight: 800; }
 .cta-block p { color: var(--muted); margin-top: 1rem; max-width: 28rem; }
@@ -297,6 +356,8 @@ footer { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wr
   .card, .btn, .stage, .col, .dcard, .media img { transition: none; }
 }
 </style>
+</head>
+<body>
 
 <div class="mesh" aria-hidden="true"><i></i><i></i><i></i></div>
 <div id="progress"></div>
@@ -320,7 +381,7 @@ footer { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wr
       <p class="lede" id="lede"></p>
       <div class="cta">
         <a class="btn primary" href="#work">View my work</a>
-        <a class="btn" href="#contact">Say hello</a>
+        <a class="btn" href="#contact">Say hello</a><a class="btn cv" href="resume/Adelaja_Sam_-_Data_Analyst_Resume.pdf" download data-track="Resume Download"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>Download CV</a>
       </div>
     </div>
     <div class="device" id="device">
@@ -346,8 +407,7 @@ footer { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wr
 
   <section id="work">
     <div class="head">
-      <div><span class="mono">Selected work</span><h2>Projects I am proud of</h2></div>
-      <div class="filters" id="filters" role="group" aria-label="Filter projects by field"></div>
+      <div><span class="mono">Selected work</span><h2>Projects I am proud of</h2><div class="filters" id="filters" role="group" aria-label="Filter projects by field"></div></div>
     </div>
     <div class="grid" id="grid"></div>
     <div class="project-pagination" id="projectPagination" aria-label="Project pages"></div>
@@ -379,7 +439,7 @@ footer { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wr
       <div><h2>Got data that needs <span class="grad">an answer?</span></h2><p>I am open to opportunities across data analytics, business intelligence, data science, research and machine learning. Let’s turn data into useful outcomes.</p></div>
       <div>
         <span class="mail" id="mail"></span>
-        <div class="row"><button class="btn primary" id="copyMail" type="button">Copy email</button><a class="btn" id="mailLink" href="#">Open mail app</a><a class="btn" href="https://linkedin.com/in/adelajasamuel99" target="_blank" rel="noopener">LinkedIn</a></div>
+        <div class="row"><button class="btn primary" id="copyMail" type="button">Copy email</button><a class="btn" id="mailLink" href="#">Open mail app</a><a class="btn wa" href="https://wa.me/2348085526159?text=Hello%20Samuel%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" rel="noopener" aria-label="Chat with Samuel on WhatsApp"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.95L2 22l5.2-1.5A9.94 9.94 0 1 0 12.04 2Zm5.8 14.1c-.25.7-1.45 1.33-2 1.4-.52.07-1.17.1-1.88-.12a17 17 0 0 1-1.7-.63c-3-1.3-4.95-4.3-5.1-4.5-.15-.2-1.2-1.6-1.2-3.04 0-1.45.76-2.16 1.03-2.45.27-.3.6-.37.8-.37h.58c.18 0 .43-.07.67.52.25.6.85 2.07.93 2.22.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.3.38-.45.5-.15.15-.3.3-.13.6.17.3.77 1.27 1.65 2.05 1.13 1 2.08 1.3 2.38 1.45.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.72.8 2.02.96.3.15.5.22.57.35.07.12.07.72-.18 1.4Z"/></svg>WhatsApp</a><a class="btn" href="https://linkedin.com/in/adelajasamuel99" target="_blank" rel="noopener">LinkedIn</a></div>
 
         <p class="mono" id="copied" style="margin-top:.7rem;font-size:.7rem" aria-live="polite"></p>
 
@@ -398,7 +458,7 @@ footer { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wr
 
 
 <dialog id="detail" aria-label="Project details"><div class="dlg" id="detailBody"></div></dialog>
-
+<dialog id="expDetail" aria-label="Experience credentials"><div class="dlg" id="expDetailBody"></div></dialog>
 <dialog id="palette" aria-label="Command menu">
 
   <input id="pq" type="text" placeholder="Jump to a section, switch role, open a project" aria-label="Search commands" autocomplete="off">
@@ -505,9 +565,9 @@ var PROJECTS = [
 
     highlights: ["Checked and handled missing values and duplicate records.", "Explored listing price and annual availability distributions, filtering extreme prices above $2,000 for the price-distribution analysis.", "Compared average listing prices and price per bed across neighbourhood groups.", "Examined price patterns by room type and the relationship between price and review counts.", "Visualized listing locations and explored correlations among numerical variables."],
 
-    image: "img/airbnb-listing-geography.png", alt: "Geographical distribution of New York Airbnb listings by room type.",
+    image: "img/airbnb-listing-geography.webp", alt: "Geographical distribution of New York Airbnb listings by room type.",
 
-    tools: ["Python", "Pandas", "NumPy", "Seaborn", "Matplotlib", "Exploratory data analysis"], images: ["img/airbnb-price-distribution.png", "img/airbnb-neighbourhood-room-type.png", "img/airbnb-price-vs-reviews.png", "img/airbnb-listing-geography.png", "img/airbnb-correlation-heatmap.png"] },
+    tools: ["Python", "Pandas", "NumPy", "Seaborn", "Matplotlib", "Exploratory data analysis"], images: ["img/airbnb-price-distribution.webp", "img/airbnb-neighbourhood-room-type.webp", "img/airbnb-price-vs-reviews.webp", "img/airbnb-listing-geography.webp", "img/airbnb-correlation-heatmap.webp"] },
 
 
   { id: "cuisine-sql", fig: "Fig 03", title: "Cuisine Orders Analysis with SQL", tags: ["Analytics"],
@@ -520,9 +580,9 @@ var PROJECTS = [
 
     highlights: ["Analyzed order volumes across restaurant outlets within each cuisine type using grouped counts and ROW_NUMBER().", "Calculated daily new-customer acquisition from each customer's first recorded order date.", "Identified January 2025 customers who placed exactly one order in January and had no orders outside that month.", "Flagged customers with no recent orders whose first order used a promotional code, and customers whose orders were all promo-based.", "Developed queries for third-order customer engagement triggers and the share of January 2025 customers acquired without a promo code."],
 
-    image: "img/cuisine-daily-acquisition-sql.png", alt: "SQL query calculating daily new customer acquisition from first order dates.",
+    image: "img/cuisine-daily-acquisition-sql.webp", alt: "SQL query calculating daily new customer acquisition from first order dates.",
 
-    tools: ["SQL Server", "CTEs", "Window functions", "Subqueries", "Aggregations", "Customer analytics"], images: ["img/cuisine-outlet-ranking-sql.png", "img/cuisine-daily-acquisition-sql.png", "img/cuisine-promo-retention-sql.png", "img/cuisine-organic-acquisition-sql.png"] },
+    tools: ["SQL Server", "CTEs", "Window functions", "Subqueries", "Aggregations", "Customer analytics"], images: ["img/cuisine-outlet-ranking-sql.webp", "img/cuisine-daily-acquisition-sql.webp", "img/cuisine-promo-retention-sql.webp", "img/cuisine-organic-acquisition-sql.webp"] },
 
   { id: "sql", fig: "Fig 04", title: "Quantium IT - Retail Strategy and Analytics", tags: ["Analytics", "Python"],
 
@@ -534,9 +594,9 @@ var PROJECTS = [
 
     highlights: ["Observed a rise in transactions ahead of Christmas and no recorded transactions on Christmas Day, consistent with store closures.", "Identified Budget older families, Mainstream young singles/couples and Mainstream retirees among the leading sales-contributing customer segments.", "Found older and young families purchased more chip units per customer on average.", "Mainstream young and midage singles/couples showed higher average price per packet than comparable Budget and Premium segments.", "THINS and DORITOS were the most frequently purchased brands among the analyzed Mainstream young singles/couples segment; 175g and 170g were the leading pack sizes reported.", "Compared trial stores 77, 86 and 88 with control stores 41, 13 and 250 respectively, examining sales trends, customer counts and product quantities."],
 
-    image: "img/quantium-chart-47.png", alt: "Quantium chart comparing total chip sales across customer life-stage and premium segments.",
+    image: "img/quantium-retail-cover.webp", alt: "Quantium Retail Strategy and Analytics cover showing the cleaning, segmentation, exploration and trial-store testing workflow.",
 
-    tools: ["Python", "Pandas", "Seaborn", "Matplotlib", "EDA", "Customer segmentation", "Statistical testing", "Retail analytics"], images: ["img/quantium-chart-37.png", "img/quantium-chart-42.png", "img/quantium-chart-47.png", "img/quantium-chart-51.png", "img/quantium-chart-55.png", "img/quantium-chart-60.png", "img/quantium-chart-69.png", "img/quantium-chart-73.png", "img/quantium-trial-22.png", "img/quantium-trial-30.png", "img/quantium-trial-38.png", "img/quantium-trial-44.png", "img/quantium-trial-47.png", "img/quantium-trial-53.png", "img/quantium-python-cleaning-code.png", "img/quantium-python-segmentation-code.png", "img/quantium-trial-store-sql-style-code.png "] },
+    tools: ["Python", "Pandas", "Seaborn", "Matplotlib", "EDA", "Customer segmentation", "Statistical testing", "Retail analytics"], images: ["img/quantium-chart-37.webp", "img/quantium-chart-42.webp", "img/quantium-chart-47.webp", "img/quantium-chart-51.webp", "img/quantium-chart-55.webp", "img/quantium-chart-60.webp", "img/quantium-chart-69.webp", "img/quantium-chart-73.webp", "img/quantium-trial-22.webp", "img/quantium-trial-30.webp", "img/quantium-trial-38.webp", "img/quantium-trial-44.webp", "img/quantium-trial-47.webp", "img/quantium-trial-53.webp", "img/quantium-python-cleaning-code.webp", "img/quantium-python-segmentation-code.webp", "img/quantium-trial-store-sql-style-code.webp "] },
 
   { id: "walmart-python-sql", fig: "Fig 05", title: "Walmart Retail Sales Analysis with Python & SQL", tags: ["Analytics"],
 
@@ -562,8 +622,7 @@ var PROJECTS = [
 
     highlights: ["Created three dashboard views: Patient Summary, Diagnosis and Finance.", "Analyzed patient counts, age groups, hospital visits and patient characteristics.", "Explored diagnosis volumes and CPT-code activity, including CPT volume against net revenue.", "Examined gross expenses, adjustments, insurance payments, patient payments, accounts receivable and net revenue.", "Included payer, location and month filters to support interactive exploration of operational and financial performance."],
 
-    image: "img/hospital-patient-summary.webp", alt: "Hospital Operations and Revenue Dashboard patient summary view.",
-    tools: ["Tableau", "Healthcare analytics", "Revenue-cycle analysis", "KPI dashboards"], images: ["img/hospital-patient-summary.webp", "img/hospital-diagnosis.webp", "img/hospital-finance.webp"] },
+    image: "img/hospital-patient-summary.webp", alt: "Hospital Operations and Revenue Dashboard patient summary view.", tools: ["Tableau", "Healthcare analytics", "Revenue-cycle analysis", "KPI dashboards"], images: ["img/hospital-patient-summary.webp", "img/hospital-diagnosis.webp", "img/hospital-finance.webp"] },
 
   { id: "insurance-tableau", fig: "Fig 07", title: "Health Insurance Cost & Risk Analysis Dashboard", tags: ["BI", "Healthcare"],
 
@@ -575,8 +634,7 @@ var PROJECTS = [
 
     highlights: ["Presented total insurance cost, average insurance cost and applicant count.", "Compared insurance-cost distributions by gender and explored age patterns.", "Examined cholesterol levels, medical status, occupation and geographic distribution.", "Included lifestyle indicators such as smoking, exercise, alcohol consumption and adventure sports.", "Used location and gender filters to support interactive analysis of applicant groups and cost patterns."],
 
-    image: "img/health-insurance-risk.webp", alt: "Health Insurance Cost and Risk Analysis dashboard.",
-    tools: ["Tableau", "Healthcare analytics", "Insurance cost analysis", "Risk indicators", "Dashboard design"], images: ["img/health-insurance-risk.webp"] },
+    image: "img/health-insurance-risk.webp", alt: "Health Insurance Cost and Risk Analysis dashboard.", tools: ["Tableau", "Healthcare analytics", "Insurance cost analysis", "Risk indicators", "Dashboard design"], images: ["img/health-insurance-risk.webp"] },
 
   { id: "customer", fig: "Fig 08", title: "Customer Behaviour Analysis Dashboard", tags: ["Analytics", "BI"],
 
@@ -588,57 +646,199 @@ var PROJECTS = [
 
     highlights: ["Compared total revenue generated by male and female customers.", "Identified customers who used discounts but spent at or above the overall average purchase amount.", "Analyzed product review ratings, discount rates and the most-purchased products within each category.", "Compared average spend and total revenue between subscribers and non-subscribers, and segmented customers into New, Returning and Loyal groups.", "Explored revenue by age group, customer location, product category and shipping type using the Power BI report."],
 
-    image: "img/customer-behaviour-powerbi-dashboard-preview.png", alt: "Preview of the Customer Behaviour Analysis Power BI report page, reconstructed from the uploaded PBIX layout.",
+    image: "img/customer-behaviour-powerbi-dashboard-preview.webp", alt: "Preview of the Customer Behaviour Analysis Power BI report page, reconstructed from the uploaded PBIX layout.",
 
-    tools: ["Power BI", "SQL", "Aggregations", "Subqueries", "CTEs", "Window functions"], images: ["img/customer-behaviour-powerbi-dashboard-preview.png", "img/customer-revenue-gender-sql.png", "img/customer-subscription-revenue-sql.png", "img/customer-segmentation-sql.png"] },
+    tools: ["Power BI", "SQL", "Aggregations", "Subqueries", "CTEs", "Window functions"], images: ["img/customer-behaviour-powerbi-dashboard-preview.webp", "img/customer-revenue-gender-sql.webp", "img/customer-subscription-revenue-sql.webp", "img/customer-segmentation-sql.webp"] },
 
-  { id: "nigeria", fig: "Fig 09", title: "Nigeria: Our Bloody Years", tags: ["Data Science", "Research"],
 
-    blurb: "A data storytelling project examining conflict-related deaths in Nigeria from 1990 to 2025.",
+  { id: "hotel-revenue", fig: "Fig 09", title: "Hotel Revenue Analysis Dashboard", tags: ["BI", "Hospitality"],
+
+    blurb: "A Power BI and SQL project analyzing hotel revenue, average daily rate, guest visits, discounts and parking capacity across City and Resort hotels.",
+
+    code: '<span class="c">-- calculate yearly hotel revenue</span>\\n<span class="k">with</span> hotels <span class="k">as</span> (\\n  <span class="k">select</span> * <span class="k">from</span> table_2018\\n  <span class="k">union</span>\\n  <span class="k">select</span> * <span class="k">from</span> table_2019\\n  <span class="k">union</span>\\n  <span class="k">select</span> * <span class="k">from</span> table_2020\\n)\\n<span class="k">select</span> arrival_date_year, hotel,\\n  <span class="f">sum</span>(<span class="k">cast</span>((stays_in_week_nights + stays_in_weekend_nights) <span class="k">as</span> numeric) * adr) <span class="k">as</span> revenue\\n<span class="k">from</span> hotels\\n<span class="k">group by</span> arrival_date_year, hotel;',
+
+    lead: "Built a Power BI dashboard supported by SQL analysis to examine hotel revenue performance across City Hotel and Resort Hotel bookings from 2018 to 2020. The report brings together revenue, average daily rate, visit volume, discounting and car-parking indicators, with hotel, country and date-period filters.",
+
+    highlights: ["Reported $159.9M in total revenue, an average daily rate of $104.47 and approximately 368K visits.", "Compared City Hotel and Resort Hotel revenue, including their contribution to total revenue.", "Tracked daily revenue performance across the reporting period and compared the two hotel types.", "Analyzed yearly revenue alongside car spaces and parking percentage.", "Used SQL CTEs and UNION queries to combine the 2018, 2019 and 2020 hotel tables and calculate revenue from stay nights multiplied by ADR.", "Joined the hotel booking data to market-segment and meal-cost tables for extended analysis."],
+
+    image: "img/hotel-revenue-dashboard.webp", alt: "Hotel Revenue Analysis Power BI dashboard showing revenue KPIs, daily performance and hotel revenue breakdown.",
+
+    tools: ["Power BI", "SQL", "CTEs", "UNION", "Joins", "Revenue analysis", "KPI dashboards"], images: ["img/hotel-revenue-dashboard.webp"] },
+
+
+  { id: "coffee-sales", fig: "Fig 10", title: "Coffee Sales Dashboard", tags: ["BI", "Sales"],
+
+    blurb: "An Excel dashboard exploring coffee sales performance by time period, country, roast type, coffee type, product size and customer loyalty.",
+
+    lead: "Built an interactive Coffee Sales Dashboard in Microsoft Excel to monitor sales trends and compare customer and product performance. The dashboard includes an order-date timeline and slicers for roast type, size and loyalty card status, alongside visuals for sales over time, sales by country and the top five customers.",
+
+    highlights: ["Tracked monthly coffee sales trends across 2019 to 2022.", "Compared sales across the United States, United Kingdom and Ireland.", "Highlighted the top five customers by sales.", "Added interactive filters for order date, roast type, product size and loyalty card status.", "Worked with order-level fields including customer, product, quantity, unit price, sales, coffee type and roast type."],
+
+    image: "img/coffee-sales-dashboard.webp", alt: "Coffee Sales Dashboard in Excel with date and product filters, sales trend, country sales and top five customers.",
+
+    tools: ["Microsoft Excel", "PivotTables", "Interactive slicers", "Dashboard design", "Sales analysis"], images: ["img/coffee-sales-dashboard.webp", "img/coffee-sales-data.png"] },
+
+  { id: "nigeria", fig: "Fig 11", title: "Nigeria: Our Bloodiest Years", tags: ["Research"],
+
+    blurb: "A data-storytelling and research project mapping 35 years of conflict-related deaths in Nigeria (1990–2025) — 76,215 recorded deaths, the deadliest years, and the named events behind the peaks — built as a single-page Tableau narrative.",
+
+    code: '<span class="c"># filter country-level conflict-death data to Nigeria</span>\nnigeria = deaths_by_country[\n  (deaths_by_country[<span class="s">"Entity"</span>] == <span class="s">"Nigeria"</span>) &amp;\n  (deaths_by_country[<span class="s">"Year"</span>].<span class="f">between</span>(<span class="k">1990</span>, <span class="k">2025</span>))\n].<span class="f">sort_values</span>(<span class="s">"Year"</span>)\n\n<span class="c"># headline metrics</span>\ntotal_deaths = nigeria[<span class="s">"Deaths"</span>].<span class="f">sum</span>()          <span class="c"># 76,215</span>\npeak_row = nigeria.<span class="f">loc</span>[nigeria[<span class="s">"Deaths"</span>].<span class="f">idxmax</span>()]  <span class="c"># 2014 → 10,287</span>\npeak_two_year = nigeria[nigeria[<span class="s">"Year"</span>].<span class="f">isin</span>([<span class="k">2014</span>, <span class="k">2015</span>])][<span class="s">"Deaths"</span>].<span class="f">sum</span>()',
+
+    lead: "A data-storytelling and research project built in Tableau that turns 35 years of conflict-death statistics into one readable, interactive visual narrative. Using Our World in Data's \"Deaths in armed conflicts by country\" dataset (1990–2025) filtered to Nigeria, the project quantifies 76,215 recorded conflict-related deaths, locates the deadliest years in time, and humanises the numbers by pairing six pivotal years with the events behind them. The design is deliberately sombre — a black timeline silhouette, restrained colour with a single blood-red accent, and tombstone markers — so the subject is treated with dignity rather than spectacle. It is intended as an act of remembrance, a teaching aid, and a model for responsible data storytelling on sensitive subject matter.",
+
+    highlights: [
+      "Quantified the full record: 76,215 recorded conflict-related deaths in Nigeria across 1990–2025 from the Our World in Data country-level dataset, one value per year, and identified 2014 as the deadliest year on record with 10,287 deaths.",
+      "Located the deadliest period: the 2014–2015 two-year span accounts for over 19,000 deaths, and the project cites Nigeria's share of global conflict deaths at about 2.27% in 2014 and 2.31% in 2015, with a global rank of 17th (flagged as stated on the dashboard and to be rechecked before republication).",
+      "Traced the shape of the series: relative quiet in the mid-2000s (e.g. 379 deaths in 2008) followed by a steep climb from 3,339 in 2013 to the 2014 peak, then a decline to 3,849 in 2016 and 2,950 in 2020 — with deaths never returning to pre-2013 levels, and 4,021 recorded in 2025.",
+      "Anchored six pivotal years with tombstone markers and plain-language event summaries: 1999 Odi Massacre, 2000 Kaduna Sharia Riots, 2014 Boko Haram's Northeast Offensive, 2015 the bloody counteroffensive, 2017 suicide bombings and insurgency, and 2023 Plateau State massacres.",
+      "Designed for impact: a black silhouette timeline against a pale background reads as a skyline of loss; colour is restrained to black, white and one blood-red accent reserved for the most important words and figures; hover tooltips humanise each year with a plain sentence such as \"In 2014 about 10,287 people were killed in armed conflicts.\"",
+      "Documented method and ethics: filtered the country-level file to Nigeria, summed yearly values for the 35-year total, identified the peak year, matched six pivotal years to event summaries, and credited Our World in Data on the page — with explicit caveats that counts are estimates, that deaths undercount displacement and trauma, and that the narrative avoids stigmatising any community.",
+      "Positioned for social impact: supports awareness, education, remembrance, advocacy and policy conversations on conflict prevention, support for displaced communities, accountability and resource allocation — and leaves viewers with the question of how to keep the number falling."
+    ],
+
+    stats: [["76,215", "recorded deaths (1990–2025)"], ["10,287", "deaths in the 2014 peak"], ["19,000+", "deaths in 2014–2015"], ["6", "pivotal years highlighted"]],
 
     image: "img/nigeria.webp", alt: "Nigeria conflict data visualization highlighting annual deaths and key periods.",
 
-    lead: "An exploratory analysis of historical conflict data, translating a long time series into a clear visual narrative.",
+    tools: ["Tableau", "Our World in Data", "Data storytelling", "Exploratory analysis", "Research", "Dashboard design", "Ethical data communication"], images: ["img/nigeria.webp"] },
 
-    highlights: ["Explored 76,215 recorded conflict-related deaths between 1990 and 2025.", "Identified 2014 as the highest year in the dataset, with 10,287 recorded deaths.", "Compared annual patterns and highlighted periods of heightened conflict.", "Used visualization and contextual research to communicate the human impact behind the data."],
+  { id: "crypto-etl", fig: "Fig 12", title: "Automated Cryptocurrency ETL and Reporting System", tags: ["Data Science", "Analytics"],
 
-    tools: ["Tableau", "Exploratory analysis", "Research", "Data storytelling"], images: ["img/nigeria.webp"] },
+    blurb: "An automated Python ETL workflow that pulls live CoinGecko market data for the top 250 assets, extracts price and market-cap signals and exports timestamped datasets with top gainers and losers.",
 
-  { id: "churn", fig: "Fig 10", title: "Telecom Customer Churn Prediction", tags: ["Data Science", "Machine Learning"],
+    code: '<span class="c"># fetch live market data and persist a timestamped snapshot</span>\nurl = <span class="s">"https://api.coingecko.com/api/v3/coins/markets"</span>\nparams = {<span class="s">"vs_currency"</span>: <span class="s">"usd"</span>, <span class="s">"order"</span>: <span class="s">"market_cap_desc"</span>, <span class="s">"per_page"</span>: <span class="k">250</span>, <span class="s">"page"</span>: <span class="k">1</span>}\n\ndf = pd.<span class="f">DataFrame</span>(requests.<span class="f">get</span>(url, params=params).<span class="f">json</span>())\ndf = df[[<span class="s">"id"</span>, <span class="s">"current_price"</span>, <span class="s">"market_cap"</span>, <span class="s">"price_change_percentage_24h"</span>, <span class="s">"high_24h"</span>, <span class="s">"low_24h"</span>, <span class="s">"ath"</span>, <span class="s">"atl"</span>]]\ndf[<span class="s">"time_stamp"</span>] = datetime.<span class="f">now</span>().<span class="f">strftime</span>(<span class="s">"%d-%m-%Y-%H:%M:%S"</span>)\ndf.<span class="f">to_csv</span>(<span class="s">f"crypto_data {today}.csv"</span>, index=<span class="k">False</span>)',
 
-    blurb: "A machine learning workflow to identify customers at risk of leaving a telecom service.",
+    lead: "Built a scheduled Python ETL pipeline that queries the CoinGecko public API for the top 250 cryptocurrencies by market capitalisation, validates the HTTP response, and transforms the raw JSON into a tidy Pandas DataFrame with eight core market fields plus a run timestamp. The pipeline isolates the top 10 daily gainers and top 10 daily losers by 24h price-change percentage, writes the full snapshot and the two ranked subsets to timestamped CSV files, and is designed for recurring execution via the schedule library.",
 
-    stats: [["7,043", "customer records"], ["84.07%", "ROC-AUC"], ["80.06%", "accuracy"], ["52.41%", "churn recall"]],
+    highlights: ["Queried the CoinGecko /coins/markets endpoint with USD currency, market-cap-descending ordering and per_page = 250 to capture the top 250 assets in one request.", "Validated response status before parsing JSON, then assembled a Pandas DataFrame and projected it to eight analysis fields: id, current_price, market_cap, price_change_percentage_24h, high_24h, low_24h, ath and atl.", "Stamped every snapshot with a datetime field (dd-mm-yyyy-HH:MM:SS) so daily runs can be compared and time-series analysis is possible.", "Used nsmallest(10) and nlargest(10) on price_change_percentage_24h to isolate the top 10 daily losers and top 10 daily gainers for quick market-mood reporting.", "Persisted three outputs per run — full snapshot, top-negative-10 and top-positive-10 — as timestamped CSVs for downstream analysis.", "Structured the workflow for automation with the schedule library and time.sleep(1) rate limiting so it can run repeatedly against the public API."],
 
-    lead: "Built a supervised learning workflow covering data preparation, feature selection, model comparison, tuning and evaluation.",
+    image: "img/crypto_etl_project_cover.webp", alt: "Crypto market ETL pipeline showing a live market data snapshot and ranked top gainers and losers.",
 
-    highlights: ["Prepared a dataset of 7,043 customer records and handled missing TotalCharges values within the training pipeline.", "Compared Logistic Regression, Random Forest and Gradient Boosting using stratified cross-validation.", "Gradient Boosting achieved the best cross-validation ROC-AUC of 0.8455.", "Test performance: 84.07% ROC-AUC, 80.06% accuracy, 65.55% precision and 52.41% recall."],
+    tools: ["Python", "Pandas", "Requests", "CoinGecko API", "Schedule", "CSV", "ETL", "Data pipeline"], images: [] },
 
-    tools: ["Python", "Pandas", "Scikit-learn", "GridSearchCV"], images: [] },
+  { id: "euro-shot-map", fig: "Fig 13", title: "Euro 2024 Shot Map & Expected Goals Analytics App", tags: ["Data Science", "Analytics", "Research"],
 
-  { id: "forecast", fig: "Fig 11", title: "Electricity Demand Forecasting", tags: ["Data Science", "Machine Learning"],
+    blurb: "A StatsBomb event-data analytics project modeling shot quality, expected goals (xG) and spatial finishing patterns across Euro 2024 — engineering geometry, pressure and freeze-frame features from 60+ raw event columns.",
 
-    blurb: "A LightGBM time-series model forecasting electricity demand 24 hours ahead using historical demand and weather features.",
+    code: '<span class="c"># filter shot events and parse spatial + freeze-frame fields</span>\nshots = events[events[<span class="s">"type"</span>] == <span class="s">"Shot"</span>].<span class="f">copy</span>()\nshots[<span class="s">"x"</span>] = shots[<span class="s">"location"</span>].<span class="f">str</span>[<span class="k">0</span>]\nshots[<span class="s">"y"</span>] = shots[<span class="s">"location"</span>].<span class="f">str</span>[<span class="k">1</span>]\n\n<span class="c"># expected goals, outcomes and spatial shot map</span>\nxg_by_team = shots.<span class="f">groupby</span>(<span class="s">"team"</span>)[<span class="s">"shot_statsbomb_xg"</span>].<span class="f">sum</span>()\ngoals = shots[shots[<span class="s">"shot_outcome"</span>] == <span class="s">"Goal"</span>]',
+
+    lead: "Built an end-to-end analytics pipeline on StatsBomb Euro 2024 event data (60+ raw columns per event, including spatial location, possession context, pressure flags, shot freeze-frames and StatsBomb xG). The project isolates shot events, parses nested JSON fields (shot end location, freeze-frame defender/goalkeeper coordinates, body part, technique and play pattern) into analysis-ready features, and explores what separates high-quality chances from low-xG attempts. It maps shot density and finishing outcomes across pitch zones, compares goals against expected goals (xG over/under-performance) by team and player, and investigates how pressure, first-time finishes, set pieces (corners, free kicks, throw-ins) and counter-attacks shift the probability of scoring.",
+
+    highlights: ["Filtered the raw event stream to Shot events and parsed nested JSON columns into tidy features: pitch location (x, y), shot end location (x, y, z), body part, technique, play pattern, under-pressure flag, first-time flag and shot outcome.", "Exploited StatsBomb's built-in xG model (`shot_statsbomb_xg`) as the shot-quality baseline, then aggregated expected goals versus actual goals to identify over- and under-performing teams and finishers.", "Reconstructed shot freeze-frames (attacking teammates, defenders and goalkeeper positions) to quantify how shot quality changes with defenders between the ball and goal.", "Built pitch-zone shot maps comparing volume, conversion rate and average xG by distance, angle and central vs wide locations, using penalty-area geometry.", "Segmented finishing performance across body parts (right foot, left foot, head), techniques (normal, volley, half-volley, overhead kick) and set-piece types (open play, corner, free kick, throw-in, penalty).", "Analyzed game-state and pressure effects: shots under pressure vs unpressured, counters vs regular play, and the relationship between xG and actual conversion.", "Delivered visual shot maps and xG-vs-goals summaries designed to support tactical scouting, player evaluation and finishing-quality analysis."],
+
+    stats: [["60+", "raw event fields parsed"], ["xG", "StatsBomb expected goals"], ["Euro 2024", "tournament dataset"], ["Pitch", "spatial shot mapping"]],
+
+    image: "img/euro-shot-map-cover.webp", alt: "Euro 2024 shot map and expected goals analysis across pitch zones.",
+
+    tools: ["Python", "Pandas", "NumPy", "StatsBomb", "xG modelling", "Spatial analysis", "JSON parsing", "Matplotlib", "Seaborn", "Data storytelling"],
+
+    images: [] },
+
+  { id: "forecast", fig: "Fig 14", title: "24-Hour-Ahead Electricity Demand Forecasting Pipeline", tags: ["Data Science", "Machine Learning"],
+
+    blurb: "An end-to-end time-series pipeline on 43,848 hourly records (2020–2024) that cleans, engineers, models and validates a 24-hour-ahead electricity demand forecast — from timestamp reconstruction and robust outlier detection to LightGBM, time-series cross-validation and SHAP explainability.",
+
+    code: '<span class="c"># horizon-safe features: every lag ≥ HORIZON hours old</span>\ndf[<span class="s">"lag_24"</span>] = df[<span class="s">"Demand"</span>].<span class="f">shift</span>(HORIZON)\ndf[<span class="s">"roll_168_mean"</span>] = df[<span class="s">"Demand"</span>].<span class="f">shift</span>(HORIZON)\n  .<span class="f">rolling</span>(<span class="k">168</span>).<span class="f">mean</span>()\n\n<span class="c"># walk-forward validation, then held-out year</span>\ntscv  = <span class="f">TimeSeriesSplit</span>(n_splits=<span class="k">5</span>)\nmodel = lgb.<span class="f">LGBMRegressor</span>(objective=<span class="s">"regression"</span>)',
+
+    lead: "Built an end-to-end time-series pipeline on 43,848 hourly electricity records spanning 2020–2024 to forecast demand 24 hours ahead. The workflow was designed so every step respects the forecast horizon and data quality: raw timestamps were rebuilt exactly (all dates parsed and every date has 24 rows), missing weather values were interpolated in time and humidity clipped to physical bounds, and demand spikes were detected with a robust local spike detector based on the median-absolute-deviation of each hour against its neighbours' average — flagging 10 sensor outliers without breaking the hourly sequence needed for lags. Exploratory analysis covered seasonality, ACF/PACF, STL decomposition and the non-linear temperature–demand response. Features included cyclical encodings (hour, day-of-week, month), lags and rolling statistics built only from data at least 24 hours old, plus degree-hour features. Seasonal-naïve baselines were benchmarked before training a LightGBM regressor, which was validated with TimeSeriesSplit cross-validation and a final held-out year, then explained with SHAP and exported in a deployment-ready format. The documented assumption is that the model receives the weather of the hour being forecast; in production it would be fed the weather forecast.",
+
+    highlights: ["Validated and rebuilt exact hourly timestamps across 43,848 rows, cross-checked the calendar columns and confirmed zero duplicate or missing hours.", "Cleaned the target with a robust local spike detector (1.4826 × MAD on the neighbour average) that flagged 10 sensor outliers while keeping the hourly sequence intact for lag features; filled missing weather values by time interpolation and clipped humidity to 0–100.", "Performed exploratory analysis on seasonality, autocorrelation (ACF/PACF), STL decomposition and the non-linear temperature–demand relationship.", "Engineered cyclical encodings (hour, day-of-week, month), horizon-safe lags and rolling statistics, and degree-hour features — every lag built from data at least 24 hours old so only information available at forecast time is used.", "Benchmarked seasonal-naïve baselines before training a LightGBM regressor, then validated with TimeSeriesSplit cross-validation and a final held-out-year test.", "Used SHAP to explain the drivers of the forecast, and exported the predictions in a deployment-ready format with documented assumptions (e.g. feeding the model weather forecasts in production)."],
 
     stats: [["43,848", "hourly records"], ["2.16%", "MAPE"], ["102.28 MW", "MAE"], ["56.4%", "MAE reduction"]],
 
-    lead: "Developed a 24-hour-ahead electricity demand forecasting workflow using hourly data from 2020 to 2024, time-series validation and a 2024 holdout set.",
+    image: "img/electricity-demand-cover.webp", alt: "Electricity demand forecasting cover showing demand vs forecast over a week.",
 
-    highlights: ["Engineered time-based and weather-related features for forecasting.", "Used time-series cross-validation and a 2024 holdout period to evaluate generalization.", "Achieved 102.28 MW MAE, 135.53 MW RMSE and 2.16% MAPE.", "Reduced MAE by 56.4% compared with the seasonal-naive baseline."],
+    tools: ["Python", "Pandas", "NumPy", "LightGBM", "Scikit-learn", "Statsmodels", "SHAP", "Time-series validation", "Matplotlib", "Seaborn"],
 
-    tools: ["Python", "LightGBM", "Pandas", "Time-series validation"], images: [] },
+    images: ["img/electricity-timestamp-rebuild.webp", "img/electricity-demand-2020-2024.webp", "img/electricity-hour-day.webp", "img/electricity-temp-demand.webp", "img/electricity-correlation-matrix.webp", "img/electricity-forecast-test-week.webp"] },
 
-  { id: "insurance", fig: "Fig 12", title: "Health Insurance Payment Prediction", tags: ["Data Science", "Machine Learning", "Healthcare"],
+  { id: "insurance", fig: "Fig 15", title: "Health Insurance Payment Prediction", tags: ["Data Science", "Machine Learning", "Healthcare"],
 
-    blurb: "A machine learning regression application that estimates health insurance payment amounts.",
+    blurb: "A Streamlit machine learning application that estimates health insurance payment amounts from demographic, lifestyle and clinical inputs.",
 
-    code: '<span class="c"># estimate payment amount</span>\nfeatures = <span class="f">preprocess</span>(input_data)\nestimate = model.<span class="f">predict</span>(features)\nst.<span class="f">metric</span>(<span class="k">"Estimated payment"</span>, estimate)',
+    code: '<span class="c"># load trained artifacts and predict</span>\nscaler = joblib.<span class="f">load</span>(<span class="s">"scaler.pkl"</span>)\nmodel  = joblib.<span class="f">load</span>(<span class="s">"best_model.pkl"</span>)\n\ninput_data[num_cols] = scaler.<span class="f">transform</span>(input_data[num_cols])\nprediction = model.<span class="f">predict</span>(input_data)[<span class="k">0</span>]\nst.<span class="f">success</span>(<span class="s">f"Estimated Payment: ${prediction:,.2f}"</span>)',
 
-    lead: "Developed an end-to-end regression workflow and Streamlit application using demographic, lifestyle and clinical features.",
+    lead: "Developed and deployed an end-to-end machine learning regression workflow that predicts health insurance payment amounts from age, gender, BMI, blood pressure, diabetic status, number of children and smoking status. The model was trained on 1,340 insurance records, cleaned of missing values, with categorical variables label-encoded and numerical features scaled. The trained artifacts (best model, scaler and label encoders) are loaded by a Streamlit app that exposes the prediction in a simple two-column form.",
 
-    highlights: ["Prepared data using feature scaling and categorical encoding.", "Trained a regression model to estimate insurance payment amounts.", "Built an interactive Streamlit interface for real-time estimates.", "Designed the app to make predictive analysis accessible through a simple user workflow."],
+    highlights: ["Cleaned the 1,340-record insurance dataset: removed duplicate rows, dropped records with missing age or region values, and confirmed a final shape of 1,332 rows.", "Performed exploratory data analysis with Matplotlib and Seaborn, comparing claim distributions, BMI, blood pressure and smoker/diabetic splits.", "Prepared features with label encoding for gender, diabetic and smoker, and standard scaling for age, BMI, blood pressure and children.", "Trained and evaluated a regression model to predict the insurance claim amount, then persisted the model, scaler and encoders with joblib.", "Built an interactive Streamlit app (app.py) that loads the trained artifacts, accepts user inputs and returns an estimated insurance payment in real time.", "Reconstructed the model pipeline with column transformer preprocessing so the deployed pipeline can serve raw, human-readable inputs end to end."],
 
-    tools: ["Python", "Scikit-learn", "Streamlit", "Regression"], images: [] }
+    image: "img/Insurance Prediction.webp", alt: "Streamlit Health Insurance Payment Prediction app showing the input form and predicted payment.",
+
+    tools: ["Python", "Pandas", "Scikit-learn", "Streamlit", "Joblib", "Regression"], images: ["img/ins 1.webp", "img/ins 2.webp", "img/ins 3.webp", "img/ins 4.webp", "img/ins 5.webp", "img/ins 6.webp"] },
+
+  { id: "diabetes", fig: "Fig 16", title: "Diabetes Risk Assessment", tags: ["Data Science", "Machine Learning", "Healthcare"],
+
+    blurb: "A Streamlit risk-assessment app that estimates diabetes risk from clinical and lifestyle inputs, with a plain-language report and recommended next steps.",
+
+    code: '<span class="c"># load pipeline, scale, predict probability</span>\npipeline = joblib.<span class="f">load</span>(<span class="s">"diabetes_pipeline.joblib"</span>)\nscaler, model = pipeline[<span class="s">"scaler"</span>], pipeline[<span class="s">"model"</span>]\n\ninput_scaled = scaler.<span class="f">transform</span>(input_data)\nproba = model.<span class="f">predict_proba</span>(input_scaled)[<span class="k">0</span>][<span class="k">1</span>]\nrisk = <span class="s">"HIGH"</span> <span class="k">if</span> proba &gt; <span class="k">0.7</span> <span class="k">else</span> <span class="s">"MODERATE"</span> <span class="k">if</span> proba &gt; <span class="k">0.4</span> <span class="k">else</span> <span class="s">"LOW"</span>',
+
+    lead: "Built and deployed a diabetes risk checker that predicts the probability of diabetes from eight clinical inputs (Age, Pregnancies, BMI, Blood Pressure, Insulin, DiabetesPedigreeFunction, Glucose and Skin Thickness). The trained pipeline — scaler, model, top-3 feature importances and feature columns — is saved with joblib and loaded by a Streamlit app that returns a risk level, model confidence, the key factors driving the result and recommended next steps. The dataset contains 768 records; the model reports about 82% accuracy.",
+
+    highlights: ["Explored the 768-record Pima diabetes dataset (8 features + Outcome): no missing values or duplicates, class split roughly 65/35.", "Visualized the outcome distribution and checked outliers across features before modelling.", "Trained a classification pipeline with standard scaling and a tree-based model, then saved the scaler, model, top-3 features and column list with joblib.", "Built a Streamlit app that takes Age, Pregnancies, BMI, Blood Pressure, Insulin, Family History, Glucose and Skin Thickness and predicts a probability.", "Mapped probability to a three-tier risk level (LOW / MODERATE / HIGH) with a model-confidence metric and colour-coded result card.", "Explained the result by surfacing the top-3 driving features (Glucose, BMI, Age, Blood Pressure, Pregnancies) with above-normal / in-range flags.", "Returned context-aware next steps (HbA1c test, fasting blood-sugar monitoring, lifestyle advice) depending on the predicted outcome."],
+
+    image: "img/Diabetes Tracker.webp", alt: "Streamlit Diabetes Risk Assessment app showing inputs, risk level and key factors driving the result.",
+
+    tools: ["Python", "Pandas", "NumPy", "Scikit-learn", "Streamlit", "Joblib", "Classification", "Model evaluation"], images: ["img/diabetes 1.webp", "img/diabetes 2.webp", "img/diabetes 3.webp", "img/diabetes 4.webp"] },
+
+  { id: "mental-health", fig: "Fig 17", title: "International Student Mental Health & Depression Analytics", tags: ["Analytics", "Healthcare", "SQL"],
+
+    blurb: "A SQL Server analysis of international student mental health, examining depression prevalence, language proficiency, academic stressors, support networks and coping strategies.",
+
+    code: '<span class="c">-- depression prevalence by student status</span>\n<span class="k">select</span> inter_dom, <span class="f">count</span>(Dep) <span class="k">as</span> Dep_count\n<span class="k">from</span> Mental_health\n<span class="k">where</span> Dep = <span class="s">\'yes\'</span>\n<span class="k">group by</span> inter_dom\n\n<span class="c">-- compare academic stress against depression severity</span>\n<span class="k">with</span> cte <span class="k">as</span> (\n  <span class="k">select</span> ToAS, DepSev,\n    <span class="f">row_number</span>() <span class="k">over</span> (<span class="k">order by</span> ToAS <span class="k">desc</span>) RN\n  <span class="k">from</span> Mental_health)\n<span class="k">select</span> * <span class="k">from</span> cte <span class="k">where</span> RN &lt;= <span class="k">5</span>',
+
+    lead: "Built a SQL Server analysis on a student mental health dataset covering international and domestic students, academic level, age, length of stay, language proficiency, depression status and severity, academic stress factors and support-seeking behaviours. The project cleaned and reshaped the raw survey data (renamed columns, dropped empty fields, removed records with no student-type value), then answered nine structured business questions using aggregations, conditional filters, CTEs and ROW_NUMBER() window functions.",
+
+    highlights: ["Compared depression prevalence between international and domestic students (76 international vs 20 domestic students reporting depression).", "Analyzed how Japanese and English language proficiency categories relate to reported depression, finding high English proficiency students showed notable depression tendencies.", "Ranked the most common causes of depression among students with major depression using average scores across Academic Performance, Academic Stress, Financial, Guilt and Miscellaneous factors — identifying academic stress and miscellaneous reasons as leading contributors.", "Evaluated how support from friends, parents and professionals relates to depression severity, finding parents were the most common support source and that students with severe depression more often relied on parents and professionals.", "Examined gender differences in support-seeking, finding female students utilized all three support types (friends, parents, professionals) more than male students.", "Investigated how length of stay affects social connection, finding medium and short-stay students reported higher social connection scores.", "Tested whether intimate partner status or religion reduces depression symptoms — most students who were religious or had an intimate partner showed reduced depression symptoms.", "Identified coping strategies associated with minimal depression, finding partner support was the most commonly associated coping strategy.", "Checked whether higher academic stress correlates with higher depression, finding no direct association — the top academic-stress scores did not align with the most severe depression levels."],
+
+    image: "img/mental-health-cover.webp", alt: "Student mental health and depression analytics cover with a SQL query and key results.",
+
+    tools: ["SQL Server", "CTEs", "Window functions", "ROW_NUMBER()", "Aggregations", "Data cleaning", "Healthcare analytics"], images: ["img/MH.png", "img/MH2.png", "img/MH3.png", "img/MH7.webp"] },
+
+  { id: "heart-disease", fig: "Fig 18", title: "Heart Disease Prediction — End-to-End Machine Learning", tags: ["Data Science", "Machine Learning", "Healthcare"],
+
+    blurb: "An end-to-end clinical machine learning project predicting heart-disease status from 13 routine measurements, with a leakage audit, model comparison, calibration and permutation importance.",
+
+    code: '<span class="c"># leakage audit: deduplicate before modelling</span>\nraw = pd.<span class="f">read_csv</span>(<span class="s">"heart.csv"</span>)\ndedup = raw.<span class="f">drop_duplicates</span>().<span class="f">reset_index</span>(drop=<span class="k">True</span>)\n\n<span class="c"># stratified holdout comparison across models</span>\nXtr, Xte, ytr, yte = <span class="f">train_test_split</span>(X, y, test_size=<span class="k">.2</span>, stratify=y)\nmodel.<span class="f">fit</span>(Xtr, ytr)\nscore = model.<span class="f">score</span>(Xte, yte)',
+
+    lead: "Built and honestly evaluated a machine-learning workflow to predict heart-disease status from 13 routine clinical measurements (age, sex, chest-pain type, resting blood pressure, cholesterol, fasting blood sugar, resting ECG, max heart rate, exercise angina, ST depression, ST slope, major vessels and thalassaemia). The dataset contained 1,025 rows but 70.5% exact duplicates; a leakage experiment showed that keeping duplicates inflates accuracy from the honest ~81% to an artificial 100%. After deduplication to 302 unique records and correcting invalid codes, the workflow compared a dummy baseline, Logistic Regression, SVC, KNN, Gaussian Naive Bayes, Random Forest, Extra Trees, Gradient Boosting and HistGradientBoosting using RepeatedStratifiedKFold, then evaluated ROC-AUC, precision, recall, F1, balanced accuracy, confusion matrix, calibration and permutation importance on a stratified holdout.",
+
+    highlights: ["Audited the dataset: 1,025 rows × 14 columns, no missing values, but 723 exact duplicate rows (70.5%) leaving only 302 unique records; also flagged invalid codes (ca = 4 in 18 rows, thal = 0 in 7 rows).", "Ran a leakage experiment comparing the same Random Forest with and without duplicates — 99.9% with duplicates vs 81.3% without, proving that a 'perfect' score is a leakage artefact and the honest accuracy is ~81%.", "Deduplicated the data and corrected invalid codes before all modelling, so every reported metric reflects genuine generalization.", "Engineered a ColumnTransformer pipeline with imputation, scaling/PowerTransformer and one-hot encoding, then benchmarked a DummyClassifier against Logistic Regression, SVC, KNN, GaussianNB, RandomForest, ExtraTrees, GradientBoosting and HistGradientBoosting.", "Used StratifiedKFold and RepeatedStratifiedKFold cross-validation plus GridSearchCV to tune and compare models on accuracy, precision, recall, F1, ROC-AUC and balanced accuracy.", "Evaluated the final soft-voting ensemble with confusion matrix, classification report, ROC curve (AUC 0.884), precision-recall curve (AP 0.914), calibration curve and threshold sweep.", "Surfaced permutation importance on held-out folds — ca, thal, cp, sex and thalach are the strongest predictors — and added logistic-regression odds ratios for interpretability."],
+
+    image: "img/heart-disease-cover.webp", alt: "Heart Disease Prediction cover comparing 99.9% leaky accuracy with 81.3% after removing duplicates.",
+
+    tools: ["Python", "Pandas", "NumPy", "Scikit-learn", "Matplotlib", "Seaborn", "Classification", "Cross-validation", "Model evaluation"], images: ["img/Heart Disease 2.webp", "img/Heart Disease 3.webp", "img/Heart Disease 4.png", "img/Heart Disease 5.webp", "img/Heart Disease 6.webp", "img/Heart Disease 7.webp", "img/Heart Disease 8.webp"] },
+
+  { id: "california-housing", fig: "Fig 19", title: "California Housing Price Prediction — Regression & OLS Diagnostics", tags: ["Data Science", "Machine Learning"],
+
+    blurb: "A regression project predicting California median house values from 20,640 district records, with outlier treatment, multicollinearity control, OLS assumption checks and a scaled scikit-learn baseline.",
+
+    code: '<span class="c"># statsmodels OLS for inference, scikit-learn for prediction</span>\nX_train_const = sm.<span class="f">add_constant</span>(X_train)\nmodel = sm.<span class="f">OLS</span>(y_train, X_train_const).<span class="f">fit</span>()\n\nlr = <span class="f">LinearRegression</span>().<span class="f">fit</span>(X_train_scaled, y_train)\nrmse = <span class="f">sqrt</span>(<span class="f">mean_squared_error</span>(y_test, lr.<span class="f">predict</span>(X_test_scaled)))',
+
+    lead: "Built an end-to-end regression workflow to predict median house value from 20,640 California district records using location, housing age, rooms, population, households, median income and ocean proximity. The data was cleaned of 207 missing total_bedrooms values, filtered for outliers with the interquartile-range rule (including the $500,000 capped values) and reduced to 19,026 records. total_bedrooms was dropped after the correlation heatmap showed severe multicollinearity (0.98 with households), ocean proximity was one-hot encoded with one category dropped to avoid the dummy-variable trap, and the data was split 80/20 (15,220 train, 3,806 test). An OLS model in statsmodels explained 58.8% of the variance in house values on the training data, with median income as the dominant predictor, and its assumptions were then tested through observed-vs-predicted, residual and exogeneity checks. A scaled scikit-learn LinearRegression baseline produced a test RMSE of about $59,400.",
+
+    highlights: ["Explored the target distribution and found a right-skewed spread of values with a sharp spike at the $500,000 cap, then removed 1,064 house-value outliers and a further 343 median-income outliers with the IQR rule.", "Used a correlation heatmap to identify multicollinearity (total_bedrooms with households at 0.98 and total_rooms at 0.94) and dropped total_bedrooms; median income showed the strongest link to house value (0.62).", "Encoded ocean_proximity as dummy variables and dropped one category to avoid perfect multicollinearity, then split the data 80/20 with a fixed random seed.", "Fitted an OLS regression (R² = 0.588, F-statistic 1,973, all predictors significant); median income was the strongest driver at roughly +$35,600 in house value per unit of income.", "Tested the OLS assumptions: observed-vs-predicted plot for linearity, a mean residual of about zero, near-zero correlation between residuals and predictors for exogeneity, and a residuals-vs-fitted plot for homoskedasticity.", "Diagnostics showed skewed, heavy-tailed residuals (skew 1.16, Jarque-Bera test significant) and underprediction at the high end, indicating that a plain linear model leaves signal on the table.", "Trained a StandardScaler plus LinearRegression baseline in scikit-learn and evaluated it on unseen data (MSE 3.53 billion, RMSE ≈ $59,406), setting a benchmark for non-linear models such as random forests or gradient boosting."],
+
+    stats: [["20,640", "district records"], ["0.588", "R² (OLS, train)"], ["$59.4K", "test RMSE"], ["19,026", "records after cleaning"]],
+
+    image: "img/california-housing-cover.webp", alt: "California Housing Price Prediction cover showing each variable's correlation with house value and the key model results.",
+
+    tools: ["Python", "Pandas", "NumPy", "Statsmodels", "Scikit-learn", "Seaborn", "Matplotlib", "Linear regression", "OLS diagnostics"], images: ["img/california-house-value-distribution.webp", "img/california-income-outliers.webp", "img/california-correlation-heatmap.webp", "img/california-observed-vs-predicted.webp", "img/california-residuals-randomness.webp", "img/california-residuals-homoskedasticity.webp"] },
+
+  { id: "twitter-sentiment", fig: "Fig 20", title: "Twitter Sentiment Analysis — NLP Text Classification", tags: ["Data Science", "Machine Learning"],
+
+    blurb: "An NLP classification pipeline that cleans and stems 50,000 tweets, converts them into TF-IDF features and trains a Logistic Regression model to predict positive or negative sentiment.",
+
+    code: '<span class="c"># TF-IDF features, then Logistic Regression</span>\nvectorizer = <span class="f">TfidfVectorizer</span>()\nX_train = vectorizer.<span class="f">fit_transform</span>(X_train)\nX_test  = vectorizer.<span class="f">transform</span>(X_test)\n\nmodel = <span class="f">LogisticRegression</span>(max_iter=<span class="k">1000</span>)\nmodel.<span class="f">fit</span>(X_train, Y_train)',
+
+    lead: "Built an end-to-end natural-language-processing workflow that classifies tweets as positive or negative. A balanced sample of 50,000 tweets (25,014 positive and 24,986 negative) was drawn from a larger Twitter dataset, with the original 0/4 sentiment labels recoded to 0/1. Each tweet was cleaned by removing non-letter characters, lowercasing, removing English stopwords and applying Porter stemming to reduce words to their roots, and the processed text was saved for the modelling stage. The data was split 80/20 with stratification (40,000 train, 10,000 test), vectorised with TF-IDF into 40,612 features, and used to train a Logistic Regression classifier. The model reached 83.5% accuracy on the training set and 75.0% on unseen test tweets, and was saved with pickle so it can be reloaded to classify new tweets.",
+
+    highlights: ["Sampled 50,000 tweets (3.125% of the full file), added column names and confirmed an almost perfectly balanced target (25,014 vs 24,986) with no missing values.", "Recoded the sentiment labels from 0/4 to 0/1 so the target works directly with scikit-learn classifiers.", "Wrote a text-cleaning function that strips non-letters, lowercases, removes NLTK stopwords and applies Porter stemming, then stored the result as a stemmed_content column.", "Split the data 80/20 with stratification so both classes keep the same proportion in the training and test sets.", "Converted the text into a sparse TF-IDF matrix with 40,612 features, fitting the vectorizer on training data only and applying it to the test data.", "Trained a Logistic Regression model and evaluated it: 83.5% training accuracy against 75.0% test accuracy, a gap that points to overfitting and leaves room for regularisation or stronger models.", "Saved the trained model with pickle, reloaded it and used it to classify a new tweet as positive or negative."],
+
+    stats: [["50,000", "tweets sampled"], ["40,612", "TF-IDF features"], ["75.0%", "test accuracy"], ["83.5%", "train accuracy"]],
+
+    image: "img/twitter-sentiment-cover.webp", alt: "Twitter Sentiment Analysis cover showing the data, cleaning, TF-IDF and Logistic Regression pipeline with accuracy results.",
+
+    tools: ["Python", "Pandas", "NumPy", "NLTK", "Scikit-learn", "TF-IDF", "Logistic Regression", "Text classification", "Pickle"], images: ["img/twitter-data-loading.webp", "img/twitter-text-preprocessing.webp", "img/twitter-tfidf-split.webp", "img/twitter-model-accuracy.webp", "img/twitter-saved-model-prediction.webp"] }
 
 ];
 
@@ -662,33 +862,160 @@ var STAGES = [
 
 
 
+/* Experience items now carry full credential metadata */
 var JOBS = [
 
-  { when: "November 2026", title: "Data Analyst Intern · Primeor Solutions", text: "Remote. Cleaned and analyzed 51,000+ retail records, completed Excel and SQL analysis, and built a three-page Power BI dashboard tracking $12.64M in sales and $1.47M in profit. Identified product and regional performance patterns and highlighted loss-making products for review.", featured: true },
+  {
+    when: "November 2026",
+    title: "Data Analyst Intern · Primeor Solutions",
+    shortText: "Remote. Cleaned and analyzed 51,000+ retail records, completed Excel and SQL analysis, and built a three-page Power BI dashboard tracking $12.64M in sales and $1.47M in profit. Identified product and regional performance patterns and highlighted loss-making products for review.",
+    featured: true,
+    org: "Primeor Solutions · Bhopal, India",
+    role: "Data Analyst Intern (Intern ID: PS/DA/2026/3222)",
+    description: "Completed a practical data analytics internship at Primeor Solutions, delivering data cleaning, SQL analysis, dashboard preparation and reporting across a 51,000+ record retail dataset. Recognised with both an Internship Completion Certificate and a formal Recommendation Letter from the Founder & CEO for analytical skill, professionalism, and the ability to turn data into meaningful insights.",
+    achievements: [
+      "Cleaned and analyzed 51,000+ retail records in Excel and SQL, answering ten business questions on products, customers, regions, discounts and loss-making orders.",
+      "Built a three-page Power BI dashboard tracking $12.64M in sales and $1.47M in profit with year, country, category and segment filters.",
+      "Identified Technology as the most profitable category and ~$25.4K in losses across the five worst-performing products, recommending pricing and discount reviews.",
+      "Received a formal Recommendation Letter praising analytical thinking, problem-solving and communication skills.",
+      "Issued Internship Completion Certificate (ID: PSCERT2026DA3222) on 30 November 2026."
+    ],
+    credentials: [
+      { label: "Internship Completion Certificate", file: "certificates/Primeor Solutions Certificate.pdf", img: "img/primeor-certificate.webp", type: "PDF" },
+      { label: "Recommendation Letter", file: "certificates/Reccomendation Letter - Adelaja Samuel.pdf", img: "img/primeor-recommendation.webp", type: "PDF" }
+    ]
+  },
 
-  { when: "July – August 2025", title: "Data Analyst Intern · Quantium Analytics", text: "Remote. Analyzed 50,000+ chips-product transactions, cleaned and merged datasets with Python, and explored purchasing trends across customer segments and festive periods. Communicated findings to support retail and marketing decisions." },
+  {
+    when: "July – August 2025",
+    title: "Data Analyst Intern · Quantium Analytics",
+    shortText: "Remote. Analyzed 50,000+ chips-product transactions, cleaned and merged datasets with Python, and explored purchasing trends across customer segments and festive periods. Communicated findings to support retail and marketing decisions.",
+    org: "Quantium Analytics (Virtual Internship)",
+    role: "Data Analyst Intern",
+    description: "Completed the Quantium Data Analytics virtual internship, working end-to-end on retail transaction and customer purchase data. Cleaned, merged and explored more than 50,000 chip-product transactions in Python, analysed customer life-stage and premium segments, and evaluated trial stores against matched control stores.",
+    achievements: [
+      "Cleaned and analysed 50,000+ chips transactions using Python (Pandas, NumPy, Matplotlib, Seaborn).",
+      "Uncovered key sales trends across customer segments and festive seasons.",
+      "Evaluated trial stores 77,86 and 88 against control stores using pre-trial patterns, correlations and customer metrics.",
+      "Delivered clear reporting and presentations to support retail store strategy and marketing decisions."
+    ],
+    credentials: []
+  },
 
-  { when: "August 2026 · Job simulation", title: "Data Visualization · Tata / Forage", text: "Framed business questions, selected effective visualizations and prepared insights for executive decision-making." },
+  {
+    when: "August 2026 · Job simulation",
+    title: "Data Visualization · Tata / Forage",
+    shortText: "Framed business questions, selected effective visualizations and prepared insights for executive decision-making.",
+    org: "Tata Consultancy Services · Forage",
+    role: "Data Visualisation Job Simulation",
+    description: "Completed the Tata Data Visualisation job simulation on Forage, practising how to frame a business scenario, choose the right visual encodings, create effective executive visuals and communicate analysis clearly to senior leadership.",
+    achievements: [
+      "Framed the business scenario and prepared client/senior-leadership questions.",
+      "Chose and created effective visualisations for executive decision-making.",
+      "Communicated insights and analysis clearly in a simulated consulting workflow.",
+      "Certificate of Completion issued by Forage (Enrolment Verification Code: 6a7c612071783d66479d76be)."
+    ],
+    credentials: [
+      { label: "Tata Data Visualisation Certificate", file: "certificates/tata-data-visualisation-certificate.pdf", img: "img/tata-certificate.webp", type: "PDF" }
+    ]
+  },
 
-  { when: "August 2026 · Job simulation", title: "Data Science · BCG X / Forage", text: "Practiced business problem framing, exploratory analysis, data cleaning, feature engineering, model evaluation and recommendations." },
+  {
+    when: "August 2026 · Job simulation",
+    title: "Data Science · BCG X / Forage",
+    shortText: "Practiced business problem framing, exploratory analysis, data cleaning, feature engineering, model evaluation and recommendations.",
+    org: "BCG X · Forage",
+    role: "Data Science Job Simulation",
+    description: "Completed the BCG X Data Science job simulation on Forage, covering business problem framing, exploratory data analysis and cleaning, feature engineering, modelling and evaluation, and translating results into insights and recommendations.",
+    achievements: [
+      "Understood the business and framed the problem.",
+      "Performed exploratory data analysis, cleaning and feature engineering.",
+      "Built and evaluated predictive models and delivered recommendations.",
+      "Certificate of Completion issued by Forage on 13 August 2026."
+    ],
+    credentials: [
+      { label: "BCG X Data Science Certificate", file: "certificates/bcgx-data-science-certificate.pdf", img: "img/bcgx-certificate.webp", type: "PDF" }
+    ]
+  },
 
-  { when: "2026 – Present", title: "Graduate Member · NSDABIE", text: "Graduate Member of the Nigerian Society of Data Analysts and Business Intelligence Experts." }
+  {
+    when: "2026 – Present",
+    title: "Graduate Member · NSDABIE",
+    shortText: "Graduate Member of the Nigerian Society of Data Analysts and Business Intelligence Experts.",
+    org: "Nigerian Society of Data Analysts and Business Intelligence Experts",
+    role: "Graduate Member",
+    description: "Active Graduate Member of the Nigerian Society of Data Analysts and Business Intelligence Experts (NSDABIE), a professional body supporting data analytics and business intelligence practitioners in Nigeria.",
+    achievements: [
+      "Membership ID: NSDABIE/GM/26/000775 — Status: Active.",
+      "Member of the Nigerian Society of Data Analysts and Business Intelligence Experts.",
+      "Printed/verified 10 November 2026."
+    ],
+    credentials: [
+      { label: "NSDABIE Membership ID", view: "img/nsdabie-member-graphic.webp", file: "certificates/NSDABIE ID CARD.pdf", img: "img/nsdabie-member-graphic.webp", type: "PDF" }
+    ]
+  }
 
 ];
 
 
 
-/* Skills are grouped around the work and tools demonstrated in the portfolio. */
-
+/* Expanded skills groups derived from actual projects, keeping containers compact */
 var SKILLS = [
 
-  { role: "analyst", title: "Data analysis", items: [{ n: "SQL", filter: "Analytics" }, { n: "Excel", filter: "Analytics" }, { n: "Python", filter: "Analytics" }, { n: "Pandas", filter: "Analytics" }, { n: "EDA", filter: "Analytics" }, { n: "Statistics", filter: "Analytics" }] },
+  { role: "analyst", title: "Data analysis", items: [
+    { n: "SQL", filter: "Analytics" },
+    { n: "Excel", filter: "Analytics" },
+    { n: "Python", filter: "Analytics" },
+    { n: "Pandas", filter: "Analytics" },
+    { n: "NumPy", filter: "Analytics" },
+    { n: "EDA", filter: "Analytics" },
+    { n: "Statistics", filter: "Analytics" },
+    { n: "CTEs", filter: "Analytics" },
+    { n: "Window Functions", filter: "Analytics" },
+    { n: "Data Cleaning", filter: "Analytics" },
+    { n: "KPI Reporting", filter: "Analytics" },
+    { n: "ETL", filter: "Analytics" }
+  ] },
 
-  { role: "bi", title: "Business intelligence", items: [{ n: "Power BI", filter: "BI" }, { n: "Tableau", filter: "BI" }, { n: "Dashboards", filter: "BI" }, { n: "KPI reporting", filter: "BI" }, { n: "Data storytelling", filter: "BI" }] },
+  { role: "bi", title: "Business intelligence", items: [
+    { n: "Power BI", filter: "BI" },
+    { n: "Tableau", filter: "BI" },
+    { n: "PivotTables", filter: "BI" },
+    { n: "Dashboards", filter: "BI" },
+    { n: "KPI Reporting", filter: "BI" },
+    { n: "Data Storytelling", filter: "BI" },
+    { n: "Interactive Slicers", filter: "BI" },
+    { n: "Revenue Analysis", filter: "BI" },
+    { n: "Executive Reporting", filter: "BI" }
+  ] },
 
-  { role: "science", title: "Data science", items: [{ n: "NumPy", filter: "Data Science" }, { n: "Matplotlib", filter: "Data Science" }, { n: "Plotly", filter: "Data Science" }, { n: "Feature engineering", filter: "Data Science" }, { n: "Model evaluation", filter: "Data Science" }] },
+  { role: "science", title: "Data science", items: [
+    { n: "Matplotlib", filter: "Data Science" },
+    { n: "Seaborn", filter: "Data Science" },
+    { n: "Plotly", filter: "Data Science" },
+    { n: "Statsmodels", filter: "Data Science" },
+    { n: "Feature Engineering", filter: "Data Science" },
+    { n: "Model Evaluation", filter: "Data Science" },
+    { n: "OLS Diagnostics", filter: "Data Science" },
+    { n: "SHAP", filter: "Data Science" },
+    { n: "NLTK", filter: "Data Science" },
+    { n: "TF-IDF", filter: "Data Science" },
+    { n: "StatsBomb", filter: "Data Science" },
+    { n: "Time-Series Validation", filter: "Data Science" }
+  ] },
 
-  { role: "ml", title: "Machine learning", items: [{ n: "Scikit-learn", filter: "Machine Learning" }, { n: "Classification", filter: "Machine Learning" }, { n: "Regression", filter: "Machine Learning" }, { n: "LightGBM", filter: "Machine Learning" }, { n: "Streamlit", filter: "Machine Learning" }] }
+  { role: "ml", title: "Machine learning", items: [
+    { n: "Scikit-learn", filter: "Machine Learning" },
+    { n: "Classification", filter: "Machine Learning" },
+    { n: "Regression", filter: "Machine Learning" },
+    { n: "LightGBM", filter: "Machine Learning" },
+    { n: "Streamlit", filter: "Machine Learning" },
+    { n: "GridSearchCV", filter: "Machine Learning" },
+    { n: "Cross-Validation", filter: "Machine Learning" },
+    { n: "Joblib", filter: "Machine Learning" },
+    { n: "Model Deployment", filter: "Machine Learning" },
+    { n: "Pickle", filter: "Machine Learning" }
+  ] }
 
 ];
 
@@ -703,6 +1030,39 @@ var SKILLS = [
 (function () {
 
   var $ = function (s) { return document.querySelector(s); };
+
+  /* ---- Privacy-friendly analytics (optional). Set provider to "plausible" or "goatcounter" and fill in id. Left blank = nothing is loaded or tracked.
+     plausible: id = your domain, e.g. "samueladelaja.com".  goatcounter: id = your code, e.g. "samuel" (from samuel.goatcounter.com). ---- */
+
+  var ANALYTICS = { provider: "", id: "" };
+  var track = function () {};
+  (function () {
+    var dnt = navigator.doNotTrack === '1' || window.doNotTrack === '1';
+    if (!ANALYTICS.provider || !ANALYTICS.id || dnt || /^(localhost|127\.|file)/.test(location.hostname || 'file')) return;
+    var sc = document.createElement('script'); sc.defer = true;
+    if (ANALYTICS.provider === 'plausible') {
+      sc.src = 'https://plausible.io/js/script.tagged-events.js'; sc.setAttribute('data-domain', ANALYTICS.id);
+      window.plausible = window.plausible || function () { (window.plausible.q = window.plausible.q || []).push(arguments); };
+      track = function (n, props) { window.plausible(n, props ? { props: props } : undefined); };
+    } else if (ANALYTICS.provider === 'goatcounter') {
+      sc.src = 'https://gc.zgo.at/count.js'; sc.setAttribute('data-goatcounter', 'https://' + ANALYTICS.id + '.goatcounter.com/count');
+      track = function (n, props) { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'event/' + n + (props && props.project ? '/' + props.project : ''), title: n, event: true }); };
+    } else return;
+    document.head.appendChild(sc);
+  })();
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a,button'); if (!a) return;
+    if (a.dataset.track) return track(a.dataset.track);
+    var h = a.getAttribute('href') || '';
+    if (h.indexOf('wa.me') > -1) track('WhatsApp Click');
+    else if (h.indexOf('mailto:') === 0 || a.id === 'copyMail') track('Email Click');
+    else if (h.indexOf('linkedin.com') > -1) track('LinkedIn Click');
+    else if (h.indexOf('github.com') > -1) track('Repository Click');
+    else if (/streamlit\.app/.test(h)) track('Live App Click');
+    else if (a.classList.contains('card') && a.dataset.id) track('Project Open', { project: a.dataset.id });
+    else if (a.closest('#jobs') || a.dataset.job) track('Experience Open');
+  });
+
 
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -888,11 +1248,13 @@ var SKILLS = [
 
   /* projects */
 
-  var fields = ['All']; PROJECTS.forEach(function (p) { p.tags.forEach(function (t) { if (fields.indexOf(t) < 0) fields.push(t); }); });
+  var hiddenFilterTags = ['sales', 'hospitality', 'python', 'sql'];
+  var FILTER_LABELS = { 'Research': 'Research & Others' };
+  var fields = ['All']; PROJECTS.forEach(function (p) { p.tags.forEach(function (t) { if (hiddenFilterTags.indexOf(String(t).toLowerCase()) < 0 && fields.indexOf(t) < 0) fields.push(t); }); });
 
   function media(p) {
 
-    if (p.image) return '<img src="' + p.image + '" alt="' + p.alt + '" loading="lazy">';
+    if (p.image) return '<img src="' + p.image + '" alt="' + p.alt + '" loading="lazy" decoding="async">';
 
     if (p.code) return '<pre>' + p.code + '</pre>';
 
@@ -902,26 +1264,29 @@ var SKILLS = [
 
   }
 
-  function renderFilters() { $('#filters').innerHTML = fields.map(function (f) { return '<button class="chip" type="button" data-f="' + f + '" aria-pressed="' + (f === filter) + '">' + f + '</button>'; }).join(''); }
+  function renderFilters() { $('#filters').innerHTML = fields.map(function (f) { return '<button class="chip" type="button" data-f="' + f + '" aria-pressed="' + (f === filter) + '">' + (FILTER_LABELS[f] || f) + '</button>'; }).join(''); }
 
   var projectPage = 0, projectsPerPage = 6;
+  var maxPerSection = 6;
+  var SECTION_LIMIT_ONLY = true; // Option A: hard cap of 6 per section
 
   function renderGrid() {
 
     var matching = PROJECTS.filter(function (p) { return filter === 'All' || p.tags.indexOf(filter) >= 0; });
-    var pageCount = Math.max(1, Math.ceil(matching.length / projectsPerPage));
+    if (SECTION_LIMIT_ONLY && filter !== 'All') matching = matching.slice(0, maxPerSection);
+    var pageCount = filter === 'All' ? Math.max(1, Math.ceil(matching.length / projectsPerPage)) : 1;
     projectPage = Math.min(projectPage, pageCount - 1);
-    var pageItems = matching.slice(projectPage * projectsPerPage, (projectPage + 1) * projectsPerPage);
+    var pageItems = filter === 'All' ? matching.slice(projectPage * projectsPerPage, (projectPage + 1) * projectsPerPage) : matching;
 
     $('#grid').innerHTML = pageItems.map(function (p) {
 
       return '<button class="card glass' + (p.slot ? ' slot' : '') + '" type="button" data-id="' + p.id + '">' +
 
-        '<span class="fig">' + p.fig + '</span>' + (p.slot ? '<span class="badge">Template slot</span>' : '') +
+        '<span class="fig">' + p.fig + '</span>' + (CASES[p.id] ? '<span class="cs-pill mono">Case study</span>' : '') + (p.slot ? '<span class="badge">Template slot</span>' : '') +
 
         '<div class="media">' + media(p) + '</div><div class="info"><h3>' + p.title + '</h3><p>' + p.blurb + '</p>' +
 
-        '<div class="tags">' + p.tags.map(function (t) { return '<span class="tag">' + t + '</span>'; }).join('') + '</div></div></button>';
+        '<div class="tags">' + p.tags.map(function (t) { return '<span class="tag">' + (FILTER_LABELS[t] || t) + '</span>'; }).join('') + '</div></div></button>';
 
     }).join('');
 
@@ -944,17 +1309,85 @@ var SKILLS = [
   // Project cover and gallery images are defined in each PROJECTS entry (image and images),
   // matching the Customer Behaviour Analysis project structure. Replace the data URI there to update images.
 
+  /* Repository and live-app links, keyed by figure number */
+
+  /* Case studies: Problem > Approach > Result > Why it matters. Only facts already stated in each project are used. */
+  var CASES = {
+    "retail": { problem: "Leadership needed one clear view of sales and profit across 51K+ retail records, and to know where money was being lost.", approach: "Cleaned the data, answered ten business questions in Excel and SQL, then built a three-page interactive Power BI report: Executive Overview, Sales Analysis, and Product & Customer Insights.", result: "$12.64M in sales and $1.47M in profit tracked. Technology came out as the most profitable category, and about $25.4K in combined losses sat in the five worst-performing products.", matters: "It shows which products to reprice or review, so discount and product-mix decisions can be targeted instead of blanket." },
+    "sql": { problem: "Understand who buys chips, what they buy and when, and judge whether trial stores really outperformed matched control stores.", approach: "Cleaned and merged 50K+ transaction and customer-segment records in Python, profiled segments, brands and pack sizes, then compared trial stores 77, 86 and 88 with control stores 41, 13 and 250 on pre-trial sales, correlations and customer counts.", result: "Sales peaked before Christmas, with none on Christmas Day. Budget older families, Mainstream young singles/couples and Mainstream retirees led sales, and Mainstream young singles/couples paid more per packet.", matters: "Segment and pack-size insight feeds category and promotion planning, and control-matched testing separates real store uplift from noise." },
+    "forecast": { problem: "Forecast electricity demand 24 hours ahead, using only information that would genuinely be available at forecast time.", approach: "Rebuilt exact hourly timestamps for 43,848 records, treated sensor spikes with a robust MAD detector, engineered horizon-safe lags, benchmarked seasonal-naive baselines, then trained and cross-validated LightGBM with a held-out final year and SHAP explanations.", result: "2.16% MAPE and 102.28 MW MAE on held-out data, a 56.4% MAE reduction against the baseline.", matters: "Day-ahead accuracy at this level supports scheduling and procurement decisions, and the horizon-safe design keeps the evaluation honest about what could be served in production." },
+    "heart-disease": { problem: "The heart dataset produced near-perfect scores, which were too good to trust for a clinical use case.", approach: "Audited the data and found 70.5% exact duplicates, proved the leakage with a with/without-duplicates test, deduplicated to 302 unique patients, fixed invalid codes, then compared nine model families with repeated cross-validation and tuned a soft-voting ensemble.", result: "Honest accuracy of about 81% against 99.9% when leaking. ROC-AUC 0.884 and average precision 0.914 on the holdout, with ca, thal, cp, sex and thalach as the strongest predictors.", matters: "In clinical screening an inflated metric is dangerous. This shows validation discipline and gives explainable drivers instead of a black-box score." },
+    "california-housing": { problem: "Predict median house value from 20,640 California districts, and test whether a plain linear model can be trusted.", approach: "Removed outliers with the IQR rule, dropped the collinear total_bedrooms (0.98 with households), encoded ocean proximity, fitted a statsmodels OLS model, then tested the linearity, exogeneity and homoskedasticity assumptions and set a scaled scikit-learn baseline.", result: "R² of 0.588 on training data and a test RMSE of about $59.4K. Median income was the dominant driver, at roughly +$35.6K per unit.", matters: "The diagnostics show where a linear model under-predicts, which gives a clear benchmark and a reason to move to tree-based models." },
+    "hotel-revenue": { hook: "$159.9M in hotel revenue, three years, one dashboard.", problem: "Show hotel leadership how City Hotel and Resort Hotel revenue, rates and visits compared across 2018 to 2020.", approach: "Combined the three yearly booking tables with SQL CTEs and UNION queries, calculated revenue from stay nights multiplied by ADR, joined market-segment and meal-cost tables, and built a Power BI dashboard with hotel, country and date filters.", result: "$159.9M total revenue, a $104.47 average daily rate and about 368K visits, split by hotel type and tracked daily and yearly alongside car-parking use.", matters: "Puts revenue, pricing and demand in one place, so revenue and pricing reviews don't need a new report each time." },
+    "hospital": { hook: "Patient volume, diagnoses and finance in one Tableau view.", problem: "Give a hospital a joined-up view of who it treats, what it diagnoses and how money flows.", approach: "Brought patient, physician, service-date, CPT, payer, transaction, location and diagnosis data into a Tableau workbook with Patient Summary, Diagnosis and Finance dashboards and payer, location and month filters.", result: "Three interactive dashboards covering patient counts and age groups, diagnosis and CPT activity against net revenue, and gross expenses, adjustments, insurance and patient payments, accounts receivable and net revenue.", matters: "Links clinical activity to revenue, so operational and finance questions can be answered from the same source." },
+    "customer": { hook: "Ten business questions, answered in SQL and Power BI.", problem: "Understand which customers, products and channels actually drive revenue.", approach: "Wrote SQL for ten business questions, then built an interactive Power BI report with filters and multiple visual types.", result: "Compared revenue by gender, subscribers vs non-subscribers and age group, segmented customers into New, Returning and Loyal, and found discount users who still spent at or above the average purchase.", matters: "Segment-level revenue and discount insight supports retention and promotion decisions." },
+    "walmart-python-sql": { hook: "10K+ retail records, from messy CSV to MySQL insight.", problem: "Turn raw Walmart transaction data into branch-level answers on payments, categories and revenue trends.", approach: "Cleaned about 10,051 records in Python (duplicates, missing values, numeric prices, a revenue total), normalized the columns, loaded the data into MySQL through SQLAlchemy, then answered business questions with ranking queries.", result: "Payment-method preferences and best-rated categories per branch, revenue and profit by category, order patterns by morning, afternoon and evening, and a flag on branches whose revenue declined from 2022 to 2023.", matters: "Shows which branches need attention and where categories and shifts are strongest." },
+    "mental-health": { hook: "Nine SQL questions on what drives student depression.", problem: "Find which factors relate to depression among international and domestic students.", approach: "Cleaned and reshaped the survey data in SQL Server, then answered nine questions using aggregations, conditional filters, CTEs and ROW_NUMBER() window functions.", result: "76 international vs 20 domestic students reported depression. Academic stress and miscellaneous reasons led the causes, parents were the most common support source, and top academic-stress scores did not map directly to the most severe depression.", matters: "Points student-support teams at where help is used and where it may be missing." },
+    "nigeria": { hook: "76,215 lives, 35 years, one respectful data story.", problem: "Conflict statistics are easy to scroll past and hard to feel.", approach: "Filtered Our World in Data's armed-conflict deaths dataset (1990 to 2025) to Nigeria and built an interactive Tableau story with six pivotal years paired with the events behind them, designed with restraint.", result: "76,215 recorded conflict-related deaths, 10,287 in the 2014 peak and more than 19,000 across 2014 to 2015.", matters: "A model for responsible data storytelling on sensitive subjects, usable for remembrance and teaching." },
+    "crypto-etl": { hook: "Top 250 coins, refreshed on a schedule, ranked automatically.", problem: "Track the crypto market daily without copying numbers by hand.", approach: "Built a Python ETL pipeline that queries the CoinGecko API, validates the response, shapes eight market fields into a Pandas DataFrame, stamps each run and ranks the daily top 10 gainers and losers, all designed to run on a schedule.", result: "Three timestamped CSVs per run (full snapshot, top 10 gainers, top 10 losers), ready for time-series and market-mood analysis.", matters: "Replaces manual data pulls with a repeatable, comparable daily snapshot." },
+    "euro-shot-map": { hook: "Goals vs expected goals, mapped pitch by pitch.", problem: "Work out what separates high-quality chances from low-xG attempts at Euro 2024.", approach: "Parsed StatsBomb event data (60+ fields) into shot features, rebuilt freeze-frames, mapped shots by pitch zone and compared goals with xG by team and player.", result: "Shot maps and xG-vs-goals summaries showing over- and under-performance, plus how pressure, first-time finishes, set pieces and counters shift scoring probability. A live Streamlit app is available.", matters: "Supports tactical scouting, player evaluation and finishing-quality analysis." },
+    "diabetes": { hook: "A deployed risk checker, about 82% accuracy, with explained results.", problem: "Give people a quick, understandable diabetes risk estimate from eight clinical inputs.", approach: "Explored the 768-record Pima dataset, trained a scaled tree-based classification pipeline, saved it with joblib and deployed it in a Streamlit app.", result: "About 82% accuracy, with each result returned as a LOW, MODERATE or HIGH risk level, a confidence score, the top driving factors and suggested next steps.", matters: "Turns a model into something a non-technical user can read and act on." },
+    "insurance": { hook: "Health insurance cost, estimated live in a Streamlit app.", problem: "Estimate a person's insurance payment from age, BMI, blood pressure, smoking, diabetic status and children.", approach: "Cleaned 1,340 records to 1,332, encoded and scaled the features, trained a regression model and persisted the model, scaler and encoders for a Streamlit front end.", result: "A deployed app that returns an estimated insurance payment in real time from plain-language inputs.", matters: "Shows the full path from data to a usable tool, not just a notebook." },
+    "insurance-tableau": { hook: "Cost and risk drivers across applicants, in one dashboard.", problem: "See what drives insurance cost across applicants.", approach: "Built a Tableau Overview dashboard linking cost with demographic, medical-history and lifestyle indicators, with location and gender filters.", result: "Total and average insurance cost and applicant count, with cost compared by gender, age, cholesterol, occupation, location and lifestyle indicators such as smoking and exercise.", matters: "Supports risk-focused pricing and underwriting questions." },
+    "twitter-sentiment": { hook: "50,000 tweets to a working sentiment classifier.", problem: "Automatically classify tweets as positive or negative.", approach: "Sampled a balanced 50,000 tweets, cleaned and stemmed the text, built 40,612 TF-IDF features and trained a Logistic Regression model, then saved it for reuse.", result: "75.0% test accuracy against 83.5% on training data, a gap that flags overfitting and where to improve.", matters: "An honest baseline that shows the next step: regularisation or stronger models." }
+  };
+  var HOOKS = {
+    "retail": "$12.64M in sales tracked, $25.4K in losses flagged.",
+    "sql": "From 50K+ transactions to segment-level retail strategy.",
+    "forecast": "A 24-hour demand forecast at 2.16% MAPE.",
+    "heart-disease": "Caught a 99.9% fake score and shipped an honest 81% model.",
+    "california-housing": "A house-price model stress-tested until it showed where it breaks."
+  };
+  Object.keys(HOOKS).forEach(function (k) { if (CASES[k]) CASES[k].hook = HOOKS[k]; });
+  var LINKS = {
+    "Fig 01": { repo: "https://github.com/XeNoX36/Primeor-Internship" },
+    "Fig 02": { repo: "https://github.com/XeNoX36/AirBnB-Analysis-Project/blob/main/README.md" },
+    "Fig 03": { repo: "https://github.com/XeNoX36/Cuisine-Orders-SQL-Project/blob/main/README.md" },
+    "Fig 04": { repo: "https://github.com/XeNoX36/Quantium-Internship" },
+    "Fig 05": { repo: "https://github.com/XeNoX36/Walmart-sales/blob/main/README.md" },
+    "Fig 06": { repo: "https://github.com/XeNoX36/Hospital-Operations-and-Revenue-Dashboard" },
+    "Fig 07": { repo: "https://github.com/XeNoX36/Health-Insurance-Cost-Risk-Analysis" },
+    "Fig 08": { repo: "https://github.com/XeNoX36/Customer-Behaviour-Analysis" },
+    "Fig 09": { repo: "https://github.com/XeNoX36/Hotel-Revenue-Analysis" },
+    "Fig 10": { repo: "https://github.com/XeNoX36/Coffee-Sales-Dashboard/blob/main/README.md" },
+    "Fig 11": { repo: "https://github.com/XeNoX36/Nigeria-Our-Bloody-Years" },
+    "Fig 12": { repo: "https://github.com/XeNoX36/Crypto-Automation-and-ETL-Project/blob/main/README.md" },
+    "Fig 13": { repo: "https://github.com/XeNoX36/SoccerLysis", app: "https://soccerlysis-app.streamlit.app" },
+    "Fig 14": { repo: "https://github.com/XeNoX36/Hourly-Electricity-Demand-Forecasting" },
+    "Fig 15": { repo: "https://github.com/XeNoX36/Health-Care-Insurance-Predictor", app: "https://health-care-insurance-predictor.streamlit.app/" },
+    "Fig 16": { repo: "https://github.com/XeNoX36/Diabetes-Risk-Checker", app: "https://diabetes-risk-checker-d9.streamlit.app/" },
+    "Fig 17": { repo: "https://github.com/XeNoX36/Students-Mental-Health/blob/main/README.md" },
+    "Fig 18": { repo: "https://github.com/XeNoX36/Predictive-Modelling-of-Heart-Disease-from-Clinical-Data/tree/main" },
+    "Fig 19": { repo: "https://github.com/XeNoX36/California-Real-Estate-Predictive-Modeling/blob/main/README.md" },
+    "Fig 20": { repo: "https://github.com/XeNoX36/Twitter-Sentiment-Analysis/blob/main/README.md" }
+  };
+
+  function caseHTML(p) {
+    var c = CASES[p.id]; if (!c) return '';
+    var cell = function (k, l) { return '<div class="case-cell"><span class="mono">' + l + '</span><p>' + c[k] + '</p></div>'; };
+    return '<div class="case"><span class="mono case-tag">Case study</span>' + (c.hook ? '<p class="case-hook">' + c.hook + '</p>' : '') + '<div class="case-grid">' + cell('problem', 'Problem') + cell('approach', 'Approach') + cell('result', 'Result') + cell('matters', 'Why it matters') + '</div></div>';
+  }
+
   function openProject(id) {
 
     var p = PROJECTS.filter(function (x) { return x.id === id; })[0]; if (!p) return;
 
     var panel = p.images.length ? '' : '<div class="panel"><div class="media">' + media(p) + '</div></div>';
 
-    var shots = p.images.length ? '<div class="shots">' + p.images.map(function (s) { return '<img src="' + s + '" alt="' + p.title + ' screenshot">'; }).join('') + '</div>' : '';
+    var shots = p.images.length ? '<div class="shots">' + p.images.map(function (s) { return '<img src="' + s + '" alt="' + p.title + ' screenshot" loading="lazy" decoding="async">'; }).join('') + '</div>' : '';
+
+    var lk = LINKS[p.fig] || {};
+    var appUrl = lk.app || lk.live;
+    var linksHTML = (lk.repo || appUrl) ? '<div class="plinks">' +
+      (appUrl ? '<a class="btn primary" href="' + appUrl + '" target="_blank" rel="noopener noreferrer">Launch live app <span aria-hidden="true">&#8599;</span></a>' : '') +
+      (lk.repo ? '<a class="btn" href="' + lk.repo + '" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">&#8599;</span></a>' : '') +
+      '</div>' : '';
 
     $('#detailBody').innerHTML = '<button class="x" type="button" aria-label="Close" data-close>&times;</button>' +
 
-      '<span class="mono" style="color:var(--brand-ink)">' + p.fig + ' · ' + p.tags.join(' · ') + '</span><h3>' + p.title + '</h3><p class="lead">' + p.lead + '</p>' +
+      '<span class="mono" style="color:var(--brand-ink)">' + p.fig + ' · ' + p.tags.map(function (t) { return FILTER_LABELS[t] || t; }).join(' · ') + '</span><h3>' + p.title + '</h3>' + caseHTML(p) + '<p class="lead">' + p.lead + '</p>' +
+
+      linksHTML +
 
       '<ul>' + p.highlights.map(function (h) { return '<li>' + h + '</li>'; }).join('') + '</ul>' +
 
@@ -991,9 +1424,142 @@ var SKILLS = [
 
 
 
-  /* jobs */
+  /* jobs / experience */
 
-  $('#jobs').innerHTML = JOBS.map(function (j) { return '<article class="job glass' + (j.featured ? ' featured' : '') + '"><span class="when mono">' + j.when + '</span><h3>' + j.title + '</h3><p>' + j.text + '</p></article>'; }).join('');
+  function renderJobs() {
+
+    $('#jobs').innerHTML = JOBS.map(function (j, i) {
+
+      var credCount = (j.credentials && j.credentials.length) ? j.credentials.length : 0;
+
+      var hint = credCount ? '<span class="cred-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>' + credCount + ' credential' + (credCount > 1 ? 's' : '') + ' · Click to view</span>' : '<span class="cred-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>Click for details</span>';
+
+      return '<article class="job glass' + (j.featured ? ' featured' : '') + '" role="button" tabindex="0" data-job="' + i + '">' +
+        '<div class="job-top"><span class="when mono">' + j.when + '</span></div>' +
+        '<h3>' + j.title + '</h3>' +
+        '<p>' + (j.shortText || j.text) + '</p>' +
+        hint +
+        '</article>';
+
+    }).join('');
+
+  }
+
+  renderJobs();
+
+  function openExperience(index) {
+
+    var j = JOBS[index]; if (!j) return;
+
+    var creds = j.credentials || [];
+
+    var credsHTML = '';
+
+    if (creds.length) {
+
+      credsHTML += '<h4 style="margin:1.35rem 0 .2rem; font-size:1.15rem; font-weight:700;">Credential Documents</h4>';
+
+      credsHTML += '<div class="cred-grid">' + creds.map(function (c) {
+
+        var isPdf = /\.pdf$/i.test(c.file) || c.type === 'PDF';
+
+        var viewSrc = c.view || c.img || c.file;
+
+        var downloadSrc = c.file || c.view || c.img;
+
+        var downloadName = c.label.replace(/[^a-z0-9]/gi, '_') + (/\.pdf$/i.test(downloadSrc) ? '.pdf' : (/\.[a-z0-9]+$/i.test(downloadSrc) ? downloadSrc.substring(downloadSrc.lastIndexOf('.')) : '.png'));
+
+        return '<div class="cred-item">' +
+
+          '<a class="thumb" href="' + viewSrc + '" target="_blank" rel="noopener" title="Open ' + c.label + '">' +
+
+          (c.img ? '<img src="' + c.img + '" alt="' + c.label + '" loading="lazy" decoding="async">' : '<div style="color:var(--muted);font-family:var(--font-mono);font-size:.8rem;padding:1rem;text-align:center;">' + c.label + '</div>') +
+
+          '</a>' +
+
+          '<div class="meta"><b>' + c.label + '</b><span>' + (isPdf ? 'PDF Document' : 'Credential Image') + '</span></div>' +
+
+          '<div class="acts">' +
+
+          '<a href="' + viewSrc + '" target="_blank" rel="noopener">View</a>' +
+
+          '<a class="primary" href="' + downloadSrc + '" download="' + downloadName + '">Download</a>' +
+
+          '</div>' +
+
+          '</div>';
+
+      }).join('') + '</div>';
+
+      if (creds.length > 1) {
+
+        credsHTML += '<div class="cred-actions-bar"><button type="button" class="btn primary" id="downloadAllCreds">Download all credentials</button></div>';
+
+      }
+
+    } else {
+
+      credsHTML += '<div class="panel" style="margin-top:1.25rem; padding:1.15rem 1.25rem; border-radius:16px; border:1px dashed var(--glass-line); background:var(--glass-hi);"><span class="mono" style="color:var(--brand-ink); display:block; margin-bottom:.35rem;">Program details</span><p style="color:var(--muted);">' + (j.description || j.shortText || j.text) + '</p></div>';
+
+    }
+
+    $('#expDetailBody').innerHTML = '<button class="x" type="button" aria-label="Close" data-close>&times;</button>' +
+      '<span class="mono" style="color:var(--brand-ink)">' + j.when + (j.org ? ' · ' + j.org : '') + '</span>' +
+      '<h3>' + j.title + '</h3>' +
+      (j.role ? '<p class="mono" style="color:var(--muted); margin-bottom:.7rem;">' + j.role + '</p>' : '') +
+      '<p class="lead">' + (j.description || j.shortText || j.text) + '</p>' +
+      (j.achievements && j.achievements.length ? '<h4 style="margin:1.25rem 0 .35rem; font-size:1.1rem; font-weight:700;">Key achievements & outcomes</h4><ul>' + j.achievements.map(function (a) { return '<li>' + a + '</li>'; }).join('') + '</ul>' : '') +
+      credsHTML;
+
+    var ed = $('#expDetail');
+
+    ed.showModal(); ed.scrollTop = 0;
+
+    var dlAll = document.getElementById('downloadAllCreds');
+
+    if (dlAll) {
+
+      dlAll.addEventListener('click', function () {
+
+        creds.forEach(function (c, k) {
+
+          setTimeout(function () {
+
+            var src = c.file || c.view || c.img;
+
+            var a = document.createElement('a');
+
+            a.href = src;
+
+            a.download = c.label.replace(/[^a-z0-9]/gi, '_') + (/\.pdf$/i.test(src) ? '.pdf' : (/\.[a-z0-9]+$/i.test(src) ? src.substring(src.lastIndexOf('.')) : '.png'));
+
+            document.body.appendChild(a); a.click(); document.body.removeChild(a);
+
+          }, k * 350);
+
+        });
+
+      });
+
+    }
+
+  }
+
+  $('#jobs').addEventListener('click', function (e) {
+
+    var j = e.target.closest('[data-job]'); if (j) openExperience(+j.dataset.job);
+
+  });
+
+  $('#jobs').addEventListener('keydown', function (e) {
+
+    if (e.key === 'Enter' || e.key === ' ') { var j = e.target.closest('[data-job]'); if (j) { e.preventDefault(); openExperience(+j.dataset.job); } }
+
+  });
+
+  var expDialog = $('#expDetail');
+
+  expDialog.addEventListener('click', function (e) { if (e.target === expDialog || e.target.closest('[data-close]')) expDialog.close(); });
 
 
 
@@ -1095,7 +1661,9 @@ var SKILLS = [
 
   ].concat(ROLES.map(function (r) { return { l: 'View as ' + r.label, k: 'role', f: function () { setRole(r.id); location.hash = '#top'; } }; }))
 
-   .concat(PROJECTS.filter(function (p) { return !p.slot; }).map(function (p) { return { l: 'Open ' + p.title, k: 'project', f: function () { openProject(p.id); } }; }));
+   .concat(PROJECTS.filter(function (p) { return !p.slot; }).map(function (p) { return { l: 'Open ' + p.title, k: 'project', f: function () { openProject(p.id); } }; }))
+
+   .concat(JOBS.map(function (j, i) { return { l: 'Experience: ' + j.title, k: 'experience', f: function () { openExperience(i); } }; }));
 
   function drawList() {
 
@@ -1139,4 +1707,4 @@ var SKILLS = [
 
 
 
-</body></html>; NOW I WANT the project section of this to be in 3 COLUMNS
+</body></html>
