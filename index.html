@@ -381,7 +381,7 @@ footer { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wr
       <p class="lede" id="lede"></p>
       <div class="cta">
         <a class="btn primary" href="#work">View my work</a>
-        <a class="btn" href="#contact">Say hello</a><a class="btn cv" href="resume/Adelaja_Sam_-_Data_Analyst_Resume.pdf" download data-track="Resume Download"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>Download CV</a>
+        <a class="btn" href="#contact">Say hello</a><a class="btn cv" id="cvBtn" href="resume/Adelaja_Sam_-_Data_Analyst_Resume.pdf" download data-track="Resume Download"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>Download CV</a>
       </div>
     </div>
     <div class="device" id="device">
@@ -495,7 +495,7 @@ var SITE = {
 
 var ROLES = [
 
-  { id: "analyst", label: "Data Analyst", filter: "Analytics", viz: "bars", vizTitle: "Retail performance snapshot",
+  { id: "analyst", label: "Data Analyst", cv: "resume/Adelaja_Sam_-_Data_Analyst_Resume.pdf", filter: "Analytics", viz: "bars", vizTitle: "Retail performance snapshot",
 
     h1a: "I turn data into ", h1b: "clear decisions.",
 
@@ -505,7 +505,7 @@ var ROLES = [
 
     chip: ["51K+", "retail records analyzed"] },
 
-  { id: "bi", label: "BI Analyst", filter: "BI", viz: "bars", vizTitle: "Business intelligence",
+  { id: "bi", label: "BI Analyst", cv: "resume/Adelaja_Sam_-_BI_Analyst_Resume.pdf", filter: "BI", viz: "bars", vizTitle: "Business intelligence",
 
     h1a: "I make performance ", h1b: "visible.",
 
@@ -515,7 +515,7 @@ var ROLES = [
 
     chip: ["$12.64M", "sales tracked in Power BI"] },
 
-  { id: "science", label: "Data Science", filter: "Data Science", viz: "scatter", vizTitle: "Exploratory analysis",
+  { id: "science", label: "Data Science", cv: "resume/Adelaja_Sam_-_Data_Scientist_Resume.pdf", filter: "Data Science", viz: "scatter", vizTitle: "Exploratory analysis",
 
     h1a: "I find patterns in ", h1b: "complex data.",
 
@@ -525,7 +525,7 @@ var ROLES = [
 
     chip: ["76K+", "Nigeria conflict deaths analyzed"] },
 
-  { id: "ml", label: "Machine Learning", filter: "Machine Learning", viz: "curve", vizTitle: "Model evaluation",
+  { id: "ml", label: "Machine Learning", cv: "resume/Adelaja_Sam_-_Data_Scientist_Resume.pdf", filter: "Machine Learning", viz: "curve", vizTitle: "Model evaluation",
 
     h1a: "I build predictive ", h1b: "solutions.",
 
@@ -1231,6 +1231,8 @@ var SKILLS = [
     document.querySelectorAll('.col').forEach(function (c) { c.classList.toggle('on', c.dataset.role === role.id); });
 
     paintHero(); setFilter(role.filter);
+
+    var cvb = document.getElementById('cvBtn'); if (cvb && role.cv) { cvb.href = role.cv; cvb.setAttribute('download', role.cv.split('/').pop()); cvb.setAttribute('data-track', 'Resume Download: ' + role.label); }
 
   }
 
